@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T10:34:10+08:00",
+ "updated": "2026-12-02T11:02:01+08:00",
  "sources": [
   {
    "id": "apple-releases",
@@ -9,7 +9,7 @@
    "ok": true,
    "error": "",
    "count": 272,
-   "updated": "2026-12-01T10:34:10+08:00"
+   "updated": "2026-12-02T11:02:01+08:00"
   },
   {
    "id": "apple-news",
@@ -19,7 +19,7 @@
    "ok": true,
    "error": "",
    "count": 60,
-   "updated": "2026-12-01T10:34:10+08:00"
+   "updated": "2026-12-02T11:02:01+08:00"
   },
   {
    "id": "swift-blog",
@@ -29,7 +29,7 @@
    "ok": true,
    "error": "",
    "count": 20,
-   "updated": "2026-12-01T10:34:10+08:00"
+   "updated": "2026-12-02T11:02:01+08:00"
   },
   {
    "id": "libs",
@@ -39,7 +39,7 @@
    "ok": true,
    "error": "",
    "count": 12,
-   "updated": "2026-12-01T10:34:10+08:00"
+   "updated": "2026-12-02T11:02:01+08:00"
   },
   {
    "id": "swift-evolution",
@@ -49,7 +49,7 @@
    "ok": true,
    "error": "",
    "count": 85,
-   "updated": "2026-12-01T10:34:10+08:00"
+   "updated": "2026-12-02T11:02:01+08:00"
   }
  ],
  "items": [
@@ -10426,10 +10426,10 @@
   {
    "id": "SE-0566",
    "title": "Infer generic arguments of result builder attributes",
-   "state": "activeReview",
+   "state": "accepted",
    "version": "",
-   "start": "2026-11-12T00:00:00Z",
-   "end": "2026-11-26T00:00:00Z",
+   "start": "",
+   "end": "",
    "url": "https://github.com/swiftlang/swift-evolution/blob/main/proposals/0566-infer-result-builder-generics.md",
    "summary": "We should enable generic result builders to be used as attributes without needing to explicitly specify generic arguments, instead allowing them to be inferred.",
    "authors": [
@@ -10446,6 +10446,10 @@
     {
      "name": "review",
      "url": "https://forums.swift.org/t/se-0566-infer-generic-arguments-of-result-builder-attributes/90702"
+    },
+    {
+     "name": "acceptance",
+     "url": "https://forums.swift.org/t/accepted-se-0566-infer-generic-arguments-of-result-builder-attributes/91296"
     }
    ]
   },
@@ -10478,10 +10482,10 @@
   {
    "id": "SE-0563",
    "title": "Improve Interaction Between `@main` and Top-Level Code",
-   "state": "activeReview",
+   "state": "accepted",
    "version": "",
-   "start": "2026-11-03T00:00:00Z",
-   "end": "2026-11-17T00:00:00Z",
+   "start": "",
+   "end": "",
    "url": "https://github.com/swiftlang/swift-evolution/blob/main/proposals/0563-improve-interaction-between-at-main-and-top-level-code.md",
    "summary": "The current rules which determine if a source file is parsed as top-level code are hard to understand and often cause confusing errors to be reported when adopting `@main`. This proposal describes a source compatible cha…",
    "authors": [
@@ -10498,6 +10502,10 @@
     {
      "name": "review",
      "url": "https://forums.swift.org/t/se-0563-improve-interaction-between-main-and-top-level-code/90434"
+    },
+    {
+     "name": "acceptance",
+     "url": "https://forums.swift.org/t/accepted-se-0563-improve-interaction-between-main-and-top-level-code/91295"
     }
    ]
   },
