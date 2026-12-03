@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T11:02:01+08:00",
+ "updated": "2026-12-03T15:48:23+08:00",
  "sources": [
   {
    "id": "apple-releases",
@@ -8,8 +8,8 @@
    "color": "#0a84ff",
    "ok": true,
    "error": "",
-   "count": 272,
-   "updated": "2026-12-02T11:02:01+08:00"
+   "count": 273,
+   "updated": "2026-12-03T15:48:23+08:00"
   },
   {
    "id": "apple-news",
@@ -19,7 +19,7 @@
    "ok": true,
    "error": "",
    "count": 60,
-   "updated": "2026-12-02T11:02:01+08:00"
+   "updated": "2026-12-03T15:48:23+08:00"
   },
   {
    "id": "swift-blog",
@@ -29,7 +29,7 @@
    "ok": true,
    "error": "",
    "count": 20,
-   "updated": "2026-12-02T11:02:01+08:00"
+   "updated": "2026-12-03T15:48:23+08:00"
   },
   {
    "id": "libs",
@@ -39,7 +39,7 @@
    "ok": true,
    "error": "",
    "count": 12,
-   "updated": "2026-12-02T11:02:01+08:00"
+   "updated": "2026-12-03T15:48:23+08:00"
   },
   {
    "id": "swift-evolution",
@@ -48,11 +48,31 @@
    "color": "#f05138",
    "ok": true,
    "error": "",
-   "count": 85,
-   "updated": "2026-12-02T11:02:01+08:00"
+   "count": 84,
+   "updated": "2026-12-03T15:48:23+08:00"
   }
  ],
  "items": [
+  {
+   "id": "https://developer.apple.com/news/releases/release-20261202a/",
+   "source": "apple-releases",
+   "kind": "release",
+   "title": "HomeView Software 27.2.2 (24V560)",
+   "url": "https://developer.apple.com/news/releases/release-20261202a/",
+   "date": "2026-12-03T02:00:00+08:00",
+   "summary": "",
+   "platform": "其他",
+   "version": "",
+   "stage": "",
+   "build": "",
+   "links": [
+    {
+     "text": "View downloads",
+     "url": "https://developer.apple.com/download/os"
+    }
+   ],
+   "first_seen": "2026-12-03T15:48:23+08:00"
+  },
   {
    "id": "https://developer.apple.com/news/releases/release-20261130f/",
    "source": "apple-releases",
@@ -9843,20 +9863,6 @@
    "version": "4.5.0",
    "body": "New Features Added drop shadow support to main thread rendering engine ( #2423 ) Added support for opacity text animators ( #2436 ) Added LottieView helper for configuring individual LottieAnimationView properties ( #2415 ) Bug Fixes Fixed issue where bezier paths could be closed incorrectly ( #2418 ) Fixed bug where font providers were ignored in precomposition layers in the main thread rendering engine ( #2439 ) Fixed issue where lottie-spm package could cause package operations to unexpectedly fail on Linux ( airbnb/lottie-spm#27 ). Version Compatibility Lottie now requires Xcode 15 / Swift 5.9 or later ( #2400 ). Our version support policy is that Lottie supports Swift / Xcode versions back to the minimum version that is permitted by Apple for submissions to the App Store. As of April 2024, this is Xcode 15 / Swift 5.9: https://developer.apple.com/news/?id=fxu2qp7b . Full Changelog : 4.4.3...4.5.0",
    "first_seen": "2026-10-20T17:47:16+08:00"
-  },
-  {
-   "id": "https://github.com/Instagram/IGListKit/releases/tag/5.0.0",
-   "source": "libs",
-   "kind": "lib",
-   "title": "IGListKit 5.0.0",
-   "url": "https://github.com/Instagram/IGListKit/releases/tag/5.0.0",
-   "date": "2024-05-13T07:12:09Z",
-   "summary": "5.0.0 is finally here! 🎉🎊🥳 This version brings all of the enhancements Instagram has been adding to IGListKit over the years since 4.0.0. We're incredibly excited for everyone to try it out and let us…",
-   "lib": "IGListKit",
-   "repo": "Instagram/IGListKit",
-   "version": "5.0.0",
-   "body": "5.0.0 is finally here! 🎉🎊🥳 This version brings all of the enhancements Instagram has been adding to IGListKit over the years since 4.0.0. We're incredibly excited for everyone to try it out and let us know what they think. If you encounter any issues, please let us know by opening a GitHub ticket. Thank you so much to all of the internal and external contributors who submitted code, reported issues and everything else that made this release possible. Breaking Changes Changed iOS deployment target to 11.0 and macOS deployment target to 10.13 Kent Sutherland (#1573) Removed unneeded diffing functions IGListDiffExperiment(...) and IGListDiffPathsExperiment(...) . Maxime Ollivier (254c041) ListSectionController.collectionContext and ListGenericSectionController.object are now implicitly-unwrapped optionals in Swift. Nate Stedman (a6526ce) The argument of IGListGenericSectionController 's -didUpdateToObject: is now generic, not id . Nate Stedman (a6526ce) Updated IGListUpdatingDelegate , including a new method to safely perform [IGListAdapter setDataSource:] and changes to -performUpdateWithCollectionViewBlock that allows section-controllers to be created before the diffing (and therefore use a more accurate toObjects array) Maxime Ollivier (43af883) // OLD - ( void )performUpdateWithCollectionViewBlock:(IGListCollectionViewBlock)collectionViewBlock fromObjects:(nullable NSArray < id <IGListDiffable>> *)fromObjects toObjectsBlock:(nullable IGListToObjectBlock)toObjectsBlock animat…",
-   "first_seen": "2026-10-20T17:47:16+08:00"
   }
  ],
  "libs": [
@@ -10510,36 +10516,6 @@
    ]
   },
   {
-   "id": "SE-0562",
-   "title": "Ownership for Subscript Parameters",
-   "state": "accepted",
-   "version": "",
-   "start": "",
-   "end": "",
-   "url": "https://github.com/swiftlang/swift-evolution/blob/main/proposals/0562-subscript-ownership-parameters.md",
-   "summary": "This proposal introduces support for `inout`, `borrowing`, and `consuming` on parameters of subscripts. It brings the capabilities of subscript parameters in line with functions and initializers.",
-   "authors": [
-    "Doug Gregor"
-   ],
-   "review_manager": [
-    "Steve Canon"
-   ],
-   "discussions": [
-    {
-     "name": "pitch",
-     "url": "https://forums.swift.org/t/pitch-ownership-for-subscript-parameters/89461"
-    },
-    {
-     "name": "review",
-     "url": "https://forums.swift.org/t/se-0562-ownership-for-subscript-parameters/90429"
-    },
-    {
-     "name": "acceptance",
-     "url": "https://forums.swift.org/t/accepted-se-0562-ownership-for-subscript-parameters/90957"
-    }
-   ]
-  },
-  {
    "id": "SE-0561",
    "title": "Span-based access to `Optional`'s storage",
    "state": "activeReview",
@@ -10598,10 +10574,10 @@
   {
    "id": "SE-0559",
    "title": "Add `bidiClass` to `Unicode.Scalar.Properties`",
-   "state": "activeReview",
+   "state": "accepted",
    "version": "",
-   "start": "2026-10-21T00:00:00Z",
-   "end": "2026-11-04T00:00:00Z",
+   "start": "",
+   "end": "",
    "url": "https://github.com/swiftlang/swift-evolution/blob/main/proposals/0559-unicode-bidi-class.md",
    "summary": "Adds a `bidiClass` property to `Unicode.Scalar.Properties` that returns a scalar's Unicode `Bidi_Class`, along with a new `Unicode.BidiClass` type to represent its values.",
    "authors": [
@@ -10619,6 +10595,10 @@
     {
      "name": "review",
      "url": "https://forums.swift.org/t/se-0559-add-bidiclass-to-unicode-scalar-properties/90186"
+    },
+    {
+     "name": "acceptance",
+     "url": "https://forums.swift.org/t/accepted-with-modifications-se-0559-add-bidiclass-to-unicode-scalar-properties/91332"
     }
    ]
   },
@@ -11978,6 +11958,36 @@
    ]
   },
   {
+   "id": "SE-0562",
+   "title": "Ownership for Subscript Parameters",
+   "state": "implemented",
+   "version": "6.5",
+   "start": "",
+   "end": "",
+   "url": "https://github.com/swiftlang/swift-evolution/blob/main/proposals/0562-subscript-ownership-parameters.md",
+   "summary": "This proposal introduces support for `inout`, `borrowing`, and `consuming` on parameters of subscripts. It brings the capabilities of subscript parameters in line with functions and initializers.",
+   "authors": [
+    "Doug Gregor"
+   ],
+   "review_manager": [
+    "Steve Canon"
+   ],
+   "discussions": [
+    {
+     "name": "pitch",
+     "url": "https://forums.swift.org/t/pitch-ownership-for-subscript-parameters/89461"
+    },
+    {
+     "name": "review",
+     "url": "https://forums.swift.org/t/se-0562-ownership-for-subscript-parameters/90429"
+    },
+    {
+     "name": "acceptance",
+     "url": "https://forums.swift.org/t/accepted-se-0562-ownership-for-subscript-parameters/90957"
+    }
+   ]
+  },
+  {
    "id": "SE-0557",
    "title": "Add `RawSpan` primitive to `Hasher`",
    "state": "implemented",
@@ -12839,36 +12849,6 @@
     {
      "name": "acceptance",
      "url": "https://forums.swift.org/t/accepted-se-0511-add-target-plugin-command-to-swift-package-manager/86206"
-    }
-   ]
-  },
-  {
-   "id": "SE-0510",
-   "title": "Introduce `Dictionary.mapKeyedValues`",
-   "state": "implemented",
-   "version": "6.5",
-   "start": "",
-   "end": "",
-   "url": "https://github.com/swiftlang/swift-evolution/blob/main/proposals/0510-dictionary-mapvalues-with-keys.md",
-   "summary": "I propose adding a method `Dictionary.mapKeyedValues` that passes the `Key` to the transformation closure.",
-   "authors": [
-    "Diana Ma"
-   ],
-   "review_manager": [
-    "Steve Canon"
-   ],
-   "discussions": [
-    {
-     "name": "pitch",
-     "url": "https://forums.swift.org/t/giving-dictionary-mapvalues-access-to-the-associated-key/83904"
-    },
-    {
-     "name": "review",
-     "url": "https://forums.swift.org/t/se-0510-dictionary-mapvalueswithkeys/84547"
-    },
-    {
-     "name": "acceptance",
-     "url": "https://forums.swift.org/t/accepted-with-modifications-se-0510-dictionary-mapvalueswithkeys/85124"
     }
    ]
   }
