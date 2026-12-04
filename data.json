@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T15:48:23+08:00",
+ "updated": "2026-12-04T16:02:01+08:00",
  "sources": [
   {
    "id": "apple-releases",
@@ -9,7 +9,7 @@
    "ok": true,
    "error": "",
    "count": 273,
-   "updated": "2026-12-03T15:48:23+08:00"
+   "updated": "2026-12-04T16:02:01+08:00"
   },
   {
    "id": "apple-news",
@@ -19,7 +19,7 @@
    "ok": true,
    "error": "",
    "count": 60,
-   "updated": "2026-12-03T15:48:23+08:00"
+   "updated": "2026-12-04T16:02:01+08:00"
   },
   {
    "id": "swift-blog",
@@ -29,7 +29,7 @@
    "ok": true,
    "error": "",
    "count": 20,
-   "updated": "2026-12-03T15:48:23+08:00"
+   "updated": "2026-12-04T16:02:01+08:00"
   },
   {
    "id": "libs",
@@ -39,7 +39,7 @@
    "ok": true,
    "error": "",
    "count": 12,
-   "updated": "2026-12-03T15:48:23+08:00"
+   "updated": "2026-12-04T16:02:01+08:00"
   },
   {
    "id": "swift-evolution",
@@ -49,10 +49,20 @@
    "ok": true,
    "error": "",
    "count": 84,
-   "updated": "2026-12-03T15:48:23+08:00"
+   "updated": "2026-12-04T16:02:01+08:00"
   }
  ],
  "items": [
+  {
+   "id": "https://developer.apple.com/news/?id=asa-winners-2026",
+   "source": "apple-news",
+   "kind": "news",
+   "title": "App Store Award winners announced",
+   "url": "https://developer.apple.com/news/?id=asa-winners-2026",
+   "date": "2026-12-03T22:00:05+08:00",
+   "summary": "Join us in celebrating the outstanding work of these developers from around the world.",
+   "first_seen": "2026-12-04T16:02:01+08:00"
+  },
   {
    "id": "https://developer.apple.com/news/releases/release-20261202a/",
    "source": "apple-releases",
@@ -9848,20 +9858,6 @@
    "lib": "JXCategoryView",
    "repo": "pujiaxin33/JXCategoryView",
    "version": "1.6.8",
-   "first_seen": "2026-10-20T17:47:16+08:00"
-  },
-  {
-   "id": "https://github.com/airbnb/lottie-ios/releases/tag/4.5.0",
-   "source": "libs",
-   "kind": "lib",
-   "title": "Lottie 4.5.0",
-   "url": "https://github.com/airbnb/lottie-ios/releases/tag/4.5.0",
-   "date": "2024-07-09T21:00:14Z",
-   "summary": "New Features Added drop shadow support to main thread rendering engine ( #2423 ) Added support for opacity text animators ( #2436 ) Added LottieView helper for configuring individual LottieAnimationVi…",
-   "lib": "Lottie",
-   "repo": "airbnb/lottie-ios",
-   "version": "4.5.0",
-   "body": "New Features Added drop shadow support to main thread rendering engine ( #2423 ) Added support for opacity text animators ( #2436 ) Added LottieView helper for configuring individual LottieAnimationView properties ( #2415 ) Bug Fixes Fixed issue where bezier paths could be closed incorrectly ( #2418 ) Fixed bug where font providers were ignored in precomposition layers in the main thread rendering engine ( #2439 ) Fixed issue where lottie-spm package could cause package operations to unexpectedly fail on Linux ( airbnb/lottie-spm#27 ). Version Compatibility Lottie now requires Xcode 15 / Swift 5.9 or later ( #2400 ). Our version support policy is that Lottie supports Swift / Xcode versions back to the minimum version that is permitted by Apple for submissions to the App Store. As of April 2024, this is Xcode 15 / Swift 5.9: https://developer.apple.com/news/?id=fxu2qp7b . Full Changelog : 4.4.3...4.5.0",
    "first_seen": "2026-10-20T17:47:16+08:00"
   }
  ],
