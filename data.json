@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T10:17:52+08:00",
+ "updated": "2026-12-09T02:45:47+08:00",
  "sources": [
   {
    "id": "apple-releases",
@@ -9,7 +9,7 @@
    "ok": true,
    "error": "",
    "count": 281,
-   "updated": "2026-12-08T10:17:52+08:00"
+   "updated": "2026-12-09T02:45:47+08:00"
   },
   {
    "id": "apple-news",
@@ -19,7 +19,7 @@
    "ok": true,
    "error": "",
    "count": 60,
-   "updated": "2026-12-08T10:17:52+08:00"
+   "updated": "2026-12-09T02:45:47+08:00"
   },
   {
    "id": "swift-blog",
@@ -29,7 +29,7 @@
    "ok": true,
    "error": "",
    "count": 20,
-   "updated": "2026-12-08T10:17:52+08:00"
+   "updated": "2026-12-09T02:45:47+08:00"
   },
   {
    "id": "libs",
@@ -39,7 +39,7 @@
    "ok": true,
    "error": "",
    "count": 12,
-   "updated": "2026-12-08T10:17:52+08:00"
+   "updated": "2026-12-09T02:45:47+08:00"
   },
   {
    "id": "swift-evolution",
@@ -49,10 +49,20 @@
    "ok": true,
    "error": "",
    "count": 85,
-   "updated": "2026-12-08T10:17:52+08:00"
+   "updated": "2026-12-09T02:45:47+08:00"
   }
  ],
  "items": [
+  {
+   "id": "https://developer.apple.com/news/?id=z7a901rb",
+   "source": "apple-news",
+   "kind": "news",
+   "title": "Hello Developer: December 2026",
+   "url": "https://developer.apple.com/news/?id=z7a901rb",
+   "date": "2026-12-09T01:00:55+08:00",
+   "summary": "In this edition: Watch a new agentic coding video series, meet this year's App Store Award winners, catch up on Touch on Mac Group Labs, and more.",
+   "first_seen": "2026-12-09T02:45:47+08:00"
+  },
   {
    "id": "https://developer.apple.com/news/releases/release-20261207h/",
    "source": "apple-releases",
@@ -9927,17 +9937,6 @@
    "date": "2026-01-30T11:15:00-04:00",
    "summary": "A Reddit thread earlier this month asked about building web apps with Swift. For this edition of “What’s new in Swift,” we invited a developer to share their experience: Hi, I’m Nick Sloan. I’m the he…",
    "first_seen": "2026-10-20T17:47:16+08:00"
-  },
-  {
-   "id": "https://www.swift.org/blog/whats-new-in-swift-january-2026/",
-   "source": "swift-blog",
-   "kind": "blog",
-   "title": "What's new in Swift: January 2026 Edition",
-   "url": "https://www.swift.org/blog/whats-new-in-swift-january-2026/",
-   "date": "2026-01-30T11:15:00-04:00",
-   "summary": "A Reddit thread earlier this month asked about building web apps with Swift. For this edition of “What’s new in Swift,” we invited a developer to share their experience: Hi, I’m Nick Sloan. I’m the he…",
-   "body": "A Reddit thread earlier this month asked about building web apps with Swift. For this edition of “What’s new in Swift,” we invited a developer to share their experience: Hi, I’m Nick Sloan. I’m the head of engineering at Studioworks , a platform that makes it easy and fun to run your creative studio, agency or freelance business. We chose Swift for Studioworks because of how easy it is to write safe and reliable code with great performance. Our Swift project makes use of Hummingbird 2 , Soto (for its incredible DynamoDB Codable support), Hummingbird MacroRouting , and Elementary . Studioworks …",
-   "first_seen": "2026-10-21T05:43:15+08:00"
   }
  ],
  "libs": [
