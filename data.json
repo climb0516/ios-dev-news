@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:33:15+08:00",
+ "updated": "2026-12-08T10:17:52+08:00",
  "sources": [
   {
    "id": "apple-releases",
@@ -8,8 +8,8 @@
    "color": "#0a84ff",
    "ok": true,
    "error": "",
-   "count": 273,
-   "updated": "2026-12-07T16:33:15+08:00"
+   "count": 281,
+   "updated": "2026-12-08T10:17:52+08:00"
   },
   {
    "id": "apple-news",
@@ -19,7 +19,7 @@
    "ok": true,
    "error": "",
    "count": 60,
-   "updated": "2026-12-07T16:33:15+08:00"
+   "updated": "2026-12-08T10:17:52+08:00"
   },
   {
    "id": "swift-blog",
@@ -29,7 +29,7 @@
    "ok": true,
    "error": "",
    "count": 20,
-   "updated": "2026-12-07T16:33:15+08:00"
+   "updated": "2026-12-08T10:17:52+08:00"
   },
   {
    "id": "libs",
@@ -39,7 +39,7 @@
    "ok": true,
    "error": "",
    "count": 12,
-   "updated": "2026-12-07T16:33:15+08:00"
+   "updated": "2026-12-08T10:17:52+08:00"
   },
   {
    "id": "swift-evolution",
@@ -48,11 +48,199 @@
    "color": "#f05138",
    "ok": true,
    "error": "",
-   "count": 84,
-   "updated": "2026-12-07T16:33:15+08:00"
+   "count": 85,
+   "updated": "2026-12-08T10:17:52+08:00"
   }
  ],
  "items": [
+  {
+   "id": "https://developer.apple.com/news/releases/release-20261207h/",
+   "source": "apple-releases",
+   "kind": "release",
+   "title": "Xcode 27.3 RC (27C47)",
+   "url": "https://developer.apple.com/news/releases/release-20261207h/",
+   "date": "2026-12-08T02:00:00+08:00",
+   "summary": "",
+   "platform": "Xcode",
+   "version": "27.3",
+   "stage": "RC",
+   "build": "27C47",
+   "links": [
+    {
+     "text": "View downloads",
+     "url": "https://developer.apple.com/download/applications"
+    },
+    {
+     "text": "View release notes",
+     "url": "https://developer.apple.com/go/?id=xcode-27_3-sdk-rn"
+    }
+   ],
+   "first_seen": "2026-12-08T10:17:52+08:00"
+  },
+  {
+   "id": "https://developer.apple.com/news/releases/release-20261207g/",
+   "source": "apple-releases",
+   "kind": "release",
+   "title": "iOS 27.3 RC (24C65)",
+   "url": "https://developer.apple.com/news/releases/release-20261207g/",
+   "date": "2026-12-08T02:00:00+08:00",
+   "summary": "",
+   "platform": "iOS",
+   "version": "27.3",
+   "stage": "RC",
+   "build": "24C65",
+   "links": [
+    {
+     "text": "View downloads",
+     "url": "https://developer.apple.com/download/os/"
+    },
+    {
+     "text": "View release notes",
+     "url": "https://developer.apple.com/go/?id=ios-27_3-rn"
+    }
+   ],
+   "first_seen": "2026-12-08T10:17:52+08:00"
+  },
+  {
+   "id": "https://developer.apple.com/news/releases/release-20261207f/",
+   "source": "apple-releases",
+   "kind": "release",
+   "title": "iPadOS 27.3 RC (24C65)",
+   "url": "https://developer.apple.com/news/releases/release-20261207f/",
+   "date": "2026-12-08T02:00:00+08:00",
+   "summary": "",
+   "platform": "iPadOS",
+   "version": "27.3",
+   "stage": "RC",
+   "build": "24C65",
+   "links": [
+    {
+     "text": "View downloads",
+     "url": "https://developer.apple.com/download/os/"
+    },
+    {
+     "text": "View release notes",
+     "url": "https://developer.apple.com/go/?id=ipados-27_3-rn"
+    }
+   ],
+   "first_seen": "2026-12-08T10:17:52+08:00"
+  },
+  {
+   "id": "https://developer.apple.com/news/releases/release-20261207e/",
+   "source": "apple-releases",
+   "kind": "release",
+   "title": "macOS 27.3 RC (26C60)",
+   "url": "https://developer.apple.com/news/releases/release-20261207e/",
+   "date": "2026-12-08T02:00:00+08:00",
+   "summary": "",
+   "platform": "macOS",
+   "version": "27.3",
+   "stage": "RC",
+   "build": "26C60",
+   "links": [
+    {
+     "text": "View downloads",
+     "url": "https://developer.apple.com/download/os/"
+    },
+    {
+     "text": "View release notes",
+     "url": "https://developer.apple.com/go/?id=macos-27_3-rn"
+    }
+   ],
+   "first_seen": "2026-12-08T10:17:52+08:00"
+  },
+  {
+   "id": "https://developer.apple.com/news/releases/release-20261207d/",
+   "source": "apple-releases",
+   "kind": "release",
+   "title": "tvOS 27.3 RC (24K311)",
+   "url": "https://developer.apple.com/news/releases/release-20261207d/",
+   "date": "2026-12-08T02:00:00+08:00",
+   "summary": "",
+   "platform": "tvOS",
+   "version": "27.3",
+   "stage": "RC",
+   "build": "24K311",
+   "links": [
+    {
+     "text": "View downloads",
+     "url": "https://developer.apple.com/download/os/"
+    },
+    {
+     "text": "View release notes",
+     "url": "https://developer.apple.com/go/?id=tvos-27_3-rn"
+    }
+   ],
+   "first_seen": "2026-12-08T10:17:52+08:00"
+  },
+  {
+   "id": "https://developer.apple.com/news/releases/release-20261207c/",
+   "source": "apple-releases",
+   "kind": "release",
+   "title": "visionOS 27.3 RC (24N310)",
+   "url": "https://developer.apple.com/news/releases/release-20261207c/",
+   "date": "2026-12-08T02:00:00+08:00",
+   "summary": "",
+   "platform": "visionOS",
+   "version": "27.3",
+   "stage": "RC",
+   "build": "24N310",
+   "links": [
+    {
+     "text": "View downloads",
+     "url": "https://developer.apple.com/download/os/"
+    },
+    {
+     "text": "View release notes",
+     "url": "https://developer.apple.com/go/?id=visionos-27_3-rn"
+    }
+   ],
+   "first_seen": "2026-12-08T10:17:52+08:00"
+  },
+  {
+   "id": "https://developer.apple.com/news/releases/release-20261207b/",
+   "source": "apple-releases",
+   "kind": "release",
+   "title": "watchOS 27.3 RC (24S309)",
+   "url": "https://developer.apple.com/news/releases/release-20261207b/",
+   "date": "2026-12-08T02:00:00+08:00",
+   "summary": "",
+   "platform": "watchOS",
+   "version": "27.3",
+   "stage": "RC",
+   "build": "24S309",
+   "links": [
+    {
+     "text": "View downloads",
+     "url": "https://developer.apple.com/download/os/"
+    },
+    {
+     "text": "View release notes",
+     "url": "https://developer.apple.com/go/?id=watchos-27_3-rn"
+    }
+   ],
+   "first_seen": "2026-12-08T10:17:52+08:00"
+  },
+  {
+   "id": "https://developer.apple.com/news/releases/release-20261207a/",
+   "source": "apple-releases",
+   "kind": "release",
+   "title": "iPadOS 26.7.4 (23H226)",
+   "url": "https://developer.apple.com/news/releases/release-20261207a/",
+   "date": "2026-12-08T02:00:00+08:00",
+   "summary": "",
+   "platform": "iPadOS",
+   "version": "26.7.4",
+   "stage": "正式版",
+   "build": "23H226",
+   "links": [
+    {
+     "text": "View downloads",
+     "url": "https://developer.apple.com/download/os"
+    }
+   ],
+   "first_seen": "2026-12-08T10:17:52+08:00"
+  },
   {
    "id": "https://developer.apple.com/news/?id=asa-winners-2026",
    "source": "apple-news",
@@ -9750,115 +9938,6 @@
    "summary": "A Reddit thread earlier this month asked about building web apps with Swift. For this edition of “What’s new in Swift,” we invited a developer to share their experience: Hi, I’m Nick Sloan. I’m the he…",
    "body": "A Reddit thread earlier this month asked about building web apps with Swift. For this edition of “What’s new in Swift,” we invited a developer to share their experience: Hi, I’m Nick Sloan. I’m the head of engineering at Studioworks , a platform that makes it easy and fun to run your creative studio, agency or freelance business. We chose Swift for Studioworks because of how easy it is to write safe and reliable code with great performance. Our Swift project makes use of Hummingbird 2 , Soto (for its incredible DynamoDB Codable support), Hummingbird MacroRouting , and Elementary . Studioworks …",
    "first_seen": "2026-10-21T05:43:15+08:00"
-  },
-  {
-   "id": "https://github.com/airbnb/lottie-ios/releases/tag/4.6.0",
-   "source": "libs",
-   "kind": "lib",
-   "title": "Lottie 4.6.0",
-   "url": "https://github.com/airbnb/lottie-ios/releases/tag/4.6.0",
-   "date": "2026-01-06T21:11:51Z",
-   "summary": "What's Changed Handle task cancellation when loading animation by @mihai8804858 in #2595 Invoke animationDidLoad on next run loop by @miguel-jimenez-0529 in #2603 Fix: isAnimationPlaying is false when…",
-   "lib": "Lottie",
-   "repo": "airbnb/lottie-ios",
-   "version": "4.6.0",
-   "body": "What's Changed Handle task cancellation when loading animation by @mihai8804858 in #2595 Invoke animationDidLoad on next run loop by @miguel-jimenez-0529 in #2603 Fix: isAnimationPlaying is false when backgroundBehavior is continuePlaying by @sunnysideupdowntown in #2598 Division by zero in LottieAnimationHelpers causes crash by @afrederick1 in #2599 Add LottieURLSession protocol to allow disabling network requests by @jqsilver in #2627 Dynamic Text Color & Stroke Support by @ciss1995 in #2633 Version Compatibility Lottie now requires Xcode 16 / Swift 6.0 or later. Our version support policy is that Lottie supports the minimum version that is permitted by Apple for submissions to the App Store. Full Changelog : 4.5.2...4.6.0",
-   "first_seen": "2026-10-20T17:47:16+08:00"
-  },
-  {
-   "id": "https://github.com/SDWebImage/SDWebImage/releases/tag/5.21.5",
-   "source": "libs",
-   "kind": "lib",
-   "title": "SDWebImage 5.21.5 · 5.21 Patch",
-   "url": "https://github.com/SDWebImage/SDWebImage/releases/tag/5.21.5",
-   "date": "2025-12-03T03:46:19Z",
-   "summary": "See all tickets marked for the 5.21.5 release Fixes Try to move the SDWebImageDownloaderOperation dataTask property initialization into synchronized lock to avoid thread-safe issue #3856 #3842",
-   "lib": "SDWebImage",
-   "repo": "SDWebImage/SDWebImage",
-   "version": "5.21.5",
-   "first_seen": "2026-10-20T17:47:16+08:00"
-  },
-  {
-   "id": "https://github.com/SDWebImage/SDWebImage/releases/tag/5.21.4",
-   "source": "libs",
-   "kind": "lib",
-   "title": "SDWebImage 5.21.4 · 5.21 Patch",
-   "url": "https://github.com/SDWebImage/SDWebImage/releases/tag/5.21.4",
-   "date": "2025-11-28T08:45:33Z",
-   "summary": "See all tickets marked for the 5.21.4 release Fixes Using @synchronized to always lock the cache/loader operation to ensure thread-safe. Fix crash issue on iOS 26 #3855 #3849",
-   "lib": "SDWebImage",
-   "repo": "SDWebImage/SDWebImage",
-   "version": "5.21.4",
-   "first_seen": "2026-10-20T17:47:16+08:00"
-  },
-  {
-   "id": "https://github.com/Instagram/IGListKit/releases/tag/5.1.0",
-   "source": "libs",
-   "kind": "lib",
-   "title": "IGListKit 5.1.0",
-   "url": "https://github.com/Instagram/IGListKit/releases/tag/5.1.0",
-   "date": "2025-10-31T06:45:28Z",
-   "summary": "Breaking Changes Added methods to the IGListAdapterDelegate to include callback methods for any time a cell will appear or did disappear from the screen. This can be used in conjunction with the IGLis…",
-   "lib": "IGListKit",
-   "repo": "Instagram/IGListKit",
-   "version": "5.1.0",
-   "body": "Breaking Changes Added methods to the IGListAdapterDelegate to include callback methods for any time a cell will appear or did disappear from the screen. This can be used in conjunction with the IGListAdapterDelegateAnnouncer to listen globally for cell lifecycle events. Any implementer of IGListAdapterDelegate must update to include these methods. Jesse Seidman (fa50aa1) , (d1d6f9d) , (03049f7) Added willCrash delegate methods in order to capture incoming crashes in IGListKit for analysis. Any implementer of IGListAdapterUpdaterDelegate and/or IGListUpdatingDelegate must update to include these methods. Hoà V. DINH (da1050e) Enhancements Replaced CocoaPods with SPM as the new dependency manager of IGListKit.xcodeproj when running unit tests. Tim Oliver (2964f06) Added handling for new collection view cell dequeue behavior in iOS 18 Maxime Ollivier (4bad7d52) Added support for Swift Concurrency Mark Davis (0ec2d52) Exposed an option to disable layout cache invalidation when new items are inserted Constantine Fry (700905e) Exposed IGListCollectionViewLayoutInvalidationContext as a public interface (1560956) Annotated main API classes with NS_SWIFT_UI_ACTOR in preparation of moving to Swift 6 Cory Wilhite (a28d835) Added autoDeselectEnabled on IGListAdapter to free each section-controller from having to do this and avoid bugs Maxime Ollivier (fec6b0e) Added associatedListAdapters as a property of UIViewController to track IGListAdapter instances bound to that view controller. M…",
-   "first_seen": "2026-10-20T17:47:16+08:00"
-  },
-  {
-   "id": "https://github.com/SDWebImage/SDWebImage/releases/tag/5.21.3",
-   "source": "libs",
-   "kind": "lib",
-   "title": "SDWebImage 5.21.3 · 5.21 Patch",
-   "url": "https://github.com/SDWebImage/SDWebImage/releases/tag/5.21.3",
-   "date": "2025-10-09T03:54:55Z",
-   "summary": "See all tickets marked for the 5.21.3 release Fixes Switched image encoding to a context-aware approach with a safe fallback, allowing per-request encoder selection without changing the public API. #3…",
-   "lib": "SDWebImage",
-   "repo": "SDWebImage/SDWebImage",
-   "version": "5.21.3",
-   "body": "See all tickets marked for the 5.21.3 release Fixes Switched image encoding to a context-aware approach with a safe fallback, allowing per-request encoder selection without changing the public API. #3844 @CloudlessMoon",
-   "first_seen": "2026-10-20T17:47:16+08:00"
-  },
-  {
-   "id": "https://github.com/airbnb/lottie-ios/releases/tag/4.5.2",
-   "source": "libs",
-   "kind": "lib",
-   "title": "Lottie 4.5.2",
-   "url": "https://github.com/airbnb/lottie-ios/releases/tag/4.5.2",
-   "date": "2025-05-27T21:26:36Z",
-   "summary": "Adds support for .lottie v2 file format by @eharrison in #2564 Support customizing contentsScale of text layer by @calda in #2559 Fix issue where animation with justified text justification would fail…",
-   "lib": "Lottie",
-   "repo": "airbnb/lottie-ios",
-   "version": "4.5.2",
-   "body": "Adds support for .lottie v2 file format by @eharrison in #2564 Support customizing contentsScale of text layer by @calda in #2559 Fix issue where animation with justified text justification would fail to parse by @calda in #2553 Adds static framework generation on CI by @Loupehope in #2561 Full Changelog : 4.5.1...4.5.2",
-   "first_seen": "2026-10-20T17:47:16+08:00"
-  },
-  {
-   "id": "https://github.com/airbnb/lottie-ios/releases/tag/4.5.1",
-   "source": "libs",
-   "kind": "lib",
-   "title": "Lottie 4.5.1",
-   "url": "https://github.com/airbnb/lottie-ios/releases/tag/4.5.1",
-   "date": "2025-01-03T21:09:10Z",
-   "summary": "What's Changed Add additional dynamic library product to Package.swift by @JensK611 in #2507 Fix frame conversion in LottieAnimationLayer.pause(at: .marker(...)) by @calda in #2469 Add possibility to …",
-   "lib": "Lottie",
-   "repo": "airbnb/lottie-ios",
-   "version": "4.5.1",
-   "body": "What's Changed Add additional dynamic library product to Package.swift by @JensK611 in #2507 Fix frame conversion in LottieAnimationLayer.pause(at: .marker(...)) by @calda in #2469 Add possibility to remove ValueProvider by @batanus in #2474 Xcode 16: fix warnings for types that inherit @unchecked Sendable by @jszumski in #2477 Trim shape default type value by @alexallah in #2478 do not crash if value is false by @DarkSatyr in #2482 Full Changelog : 4.5.0...4.5.1",
-   "first_seen": "2026-10-20T17:47:16+08:00"
-  },
-  {
-   "id": "https://github.com/pujiaxin33/JXCategoryView/releases/tag/1.6.8",
-   "source": "libs",
-   "kind": "lib",
-   "title": "JXCategoryView 1.6.8",
-   "url": "https://github.com/pujiaxin33/JXCategoryView/releases/tag/1.6.8",
-   "date": "2024-07-10T02:44:27Z",
-   "summary": "",
-   "lib": "JXCategoryView",
-   "repo": "pujiaxin33/JXCategoryView",
-   "version": "1.6.8",
-   "first_seen": "2026-10-20T17:47:16+08:00"
   }
  ],
  "libs": [
@@ -10321,6 +10400,33 @@
  ],
  "evolution": [
   {
+   "id": "SE-0571",
+   "title": "`@once` functions",
+   "state": "activeReview",
+   "version": "",
+   "start": "2026-12-07T00:00:00Z",
+   "end": "2026-12-17T00:00:00Z",
+   "url": "https://github.com/swiftlang/swift-evolution/blob/main/proposals/0571-called-once-functions.md",
+   "summary": "This proposal introduces a `@once` attribute for closures that execute exactly once and `@callable(once)` for closures that execute at most once. Making execution semantics visible to the compiler lets it diagnose incorr…",
+   "authors": [
+    "Pavel Yaskevich",
+    "Allan Shortlidge"
+   ],
+   "review_manager": [
+    "Ben Cohen"
+   ],
+   "discussions": [
+    {
+     "name": "first pitch",
+     "url": "https://forums.swift.org/t/89088"
+    },
+    {
+     "name": "second pitch",
+     "url": "https://forums.swift.org/t/90515"
+    }
+   ]
+  },
+  {
    "id": "SE-0570",
    "title": "Merge local and global mirror configuration",
    "state": "activeReview",
@@ -10630,11 +10736,11 @@
   },
   {
    "id": "SE-0556",
-   "title": "Cell, ConstCell, and Volatile",
+   "title": "Cell and MutableCell",
    "state": "activeReview",
    "version": "",
    "start": "2026-10-09T00:00:00Z",
-   "end": "2026-11-10T00:00:00Z",
+   "end": "2026-12-11T00:00:00Z",
    "url": "https://github.com/swiftlang/swift-evolution/blob/main/proposals/0556-cell.md",
    "summary": "Introduces a family of `Cell` types that provide looser requirements around exclusivity, making them suitable for shared memory, synchronization primitives, concurrent data structures, and interoperability with other lan…",
    "authors": [
