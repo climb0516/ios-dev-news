@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T02:45:47+08:00",
+ "updated": "2026-12-09T19:40:43+08:00",
  "sources": [
   {
    "id": "apple-releases",
@@ -9,7 +9,7 @@
    "ok": true,
    "error": "",
    "count": 281,
-   "updated": "2026-12-09T02:45:47+08:00"
+   "updated": "2026-12-09T19:40:43+08:00"
   },
   {
    "id": "apple-news",
@@ -19,7 +19,7 @@
    "ok": true,
    "error": "",
    "count": 60,
-   "updated": "2026-12-09T02:45:47+08:00"
+   "updated": "2026-12-09T19:40:43+08:00"
   },
   {
    "id": "swift-blog",
@@ -29,7 +29,7 @@
    "ok": true,
    "error": "",
    "count": 20,
-   "updated": "2026-12-09T02:45:47+08:00"
+   "updated": "2026-12-09T19:40:43+08:00"
   },
   {
    "id": "libs",
@@ -39,7 +39,7 @@
    "ok": true,
    "error": "",
    "count": 12,
-   "updated": "2026-12-09T02:45:47+08:00"
+   "updated": "2026-12-09T19:40:43+08:00"
   },
   {
    "id": "swift-evolution",
@@ -49,7 +49,7 @@
    "ok": true,
    "error": "",
    "count": 85,
-   "updated": "2026-12-09T02:45:47+08:00"
+   "updated": "2026-12-09T19:40:43+08:00"
   }
  ],
  "items": [
@@ -10399,6 +10399,32 @@
  ],
  "evolution": [
   {
+   "id": "SE-0572",
+   "title": "Dynamic Casting of Noncopyable Values",
+   "state": "activeReview",
+   "version": "",
+   "start": "2026-12-08T00:00:00Z",
+   "end": "2026-12-15T00:00:00Z",
+   "url": "https://github.com/swiftlang/swift-evolution/blob/main/proposals/0572-dynamic-casting-of-noncopyable-values.md",
+   "summary": "Expands support for noncopyable values:",
+   "authors": [
+    "Tim Kientzle"
+   ],
+   "review_manager": [
+    "Doug Gregor"
+   ],
+   "discussions": [
+    {
+     "name": "pitch",
+     "url": "https://forums.swift.org/t/noncopyable-existentials-and-casting/90306"
+    },
+    {
+     "name": "review",
+     "url": "https://forums.swift.org/t/se-0572-dynamic-casting-of-noncopyable-values/91517"
+    }
+   ]
+  },
+  {
    "id": "SE-0571",
    "title": "`@once` functions",
    "state": "activeReview",
@@ -10583,36 +10609,6 @@
     {
      "name": "review",
      "url": "https://forums.swift.org/t/se-0565-allow-deprecating-package-products/90664"
-    }
-   ]
-  },
-  {
-   "id": "SE-0563",
-   "title": "Improve Interaction Between `@main` and Top-Level Code",
-   "state": "accepted",
-   "version": "",
-   "start": "",
-   "end": "",
-   "url": "https://github.com/swiftlang/swift-evolution/blob/main/proposals/0563-improve-interaction-between-at-main-and-top-level-code.md",
-   "summary": "The current rules which determine if a source file is parsed as top-level code are hard to understand and often cause confusing errors to be reported when adopting `@main`. This proposal describes a source compatible cha…",
-   "authors": [
-    "Owen Voorhees"
-   ],
-   "review_manager": [
-    "Holly Borla"
-   ],
-   "discussions": [
-    {
-     "name": "pitch",
-     "url": "https://forums.swift.org/t/pitch-improve-interaction-between-main-and-top-level-code/89259"
-    },
-    {
-     "name": "review",
-     "url": "https://forums.swift.org/t/se-0563-improve-interaction-between-main-and-top-level-code/90434"
-    },
-    {
-     "name": "acceptance",
-     "url": "https://forums.swift.org/t/accepted-se-0563-improve-interaction-between-main-and-top-level-code/91295"
     }
    ]
   },
@@ -12059,6 +12055,36 @@
    ]
   },
   {
+   "id": "SE-0563",
+   "title": "Improve Interaction Between `@main` and Top-Level Code",
+   "state": "implemented",
+   "version": "Next",
+   "start": "",
+   "end": "",
+   "url": "https://github.com/swiftlang/swift-evolution/blob/main/proposals/0563-improve-interaction-between-at-main-and-top-level-code.md",
+   "summary": "The current rules which determine if a source file is parsed as top-level code are hard to understand and often cause confusing errors to be reported when adopting `@main`. This proposal describes a source compatible cha…",
+   "authors": [
+    "Owen Voorhees"
+   ],
+   "review_manager": [
+    "Holly Borla"
+   ],
+   "discussions": [
+    {
+     "name": "pitch",
+     "url": "https://forums.swift.org/t/pitch-improve-interaction-between-main-and-top-level-code/89259"
+    },
+    {
+     "name": "review",
+     "url": "https://forums.swift.org/t/se-0563-improve-interaction-between-main-and-top-level-code/90434"
+    },
+    {
+     "name": "acceptance",
+     "url": "https://forums.swift.org/t/accepted-se-0563-improve-interaction-between-main-and-top-level-code/91295"
+    }
+   ]
+  },
+  {
    "id": "SE-0562",
    "title": "Ownership for Subscript Parameters",
    "state": "implemented",
@@ -12920,36 +12946,6 @@
     {
      "name": "acceptance",
      "url": "https://forums.swift.org/t/accepted-se-0512-document-that-mutex-withlockifavailable-cannot-spuriously-fail/85225"
-    }
-   ]
-  },
-  {
-   "id": "SE-0511",
-   "title": "SwiftPM Add Target Plugin Command",
-   "state": "implemented",
-   "version": "6.4",
-   "start": "",
-   "end": "",
-   "url": "https://github.com/swiftlang/swift-evolution/blob/main/proposals/0511-swiftpm-add-target-plugin.md",
-   "summary": "This proposal introduces a new `swift package add-target-plugin` command that allows developers to add plugin usages to existing targets in their `Package.swift` manifest directly from the command line.",
-   "authors": [
-    "Gage Halverson"
-   ],
-   "review_manager": [
-    "Mikaela Caron"
-   ],
-   "discussions": [
-    {
-     "name": "pitch",
-     "url": "https://forums.swift.org/t/proposal-swift-package-add-target-plugin-command-to-swiftpm/77930"
-    },
-    {
-     "name": "review",
-     "url": "https://forums.swift.org/t/se-0511-swiftpm-add-target-plugin-command/84587"
-    },
-    {
-     "name": "acceptance",
-     "url": "https://forums.swift.org/t/accepted-se-0511-add-target-plugin-command-to-swift-package-manager/86206"
     }
    ]
   }
