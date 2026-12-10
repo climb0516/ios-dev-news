@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T11:19:05+08:00",
+ "updated": "2026-12-11T07:06:10+08:00",
  "sources": [
   {
    "id": "apple-releases",
@@ -8,8 +8,8 @@
    "color": "#0a84ff",
    "ok": true,
    "error": "",
-   "count": 282,
-   "updated": "2026-12-10T11:19:05+08:00"
+   "count": 283,
+   "updated": "2026-12-11T07:06:10+08:00"
   },
   {
    "id": "apple-news",
@@ -19,7 +19,7 @@
    "ok": true,
    "error": "",
    "count": 60,
-   "updated": "2026-12-10T11:19:05+08:00"
+   "updated": "2026-12-11T07:06:10+08:00"
   },
   {
    "id": "swift-blog",
@@ -29,7 +29,7 @@
    "ok": true,
    "error": "",
    "count": 20,
-   "updated": "2026-12-10T11:19:05+08:00"
+   "updated": "2026-12-11T07:06:10+08:00"
   },
   {
    "id": "libs",
@@ -39,7 +39,7 @@
    "ok": true,
    "error": "",
    "count": 12,
-   "updated": "2026-12-10T11:19:05+08:00"
+   "updated": "2026-12-11T07:06:10+08:00"
   },
   {
    "id": "swift-evolution",
@@ -49,10 +49,30 @@
    "ok": true,
    "error": "",
    "count": 85,
-   "updated": "2026-12-10T11:19:05+08:00"
+   "updated": "2026-12-11T07:06:10+08:00"
   }
  ],
  "items": [
+  {
+   "id": "https://developer.apple.com/news/releases/release-20261210a/",
+   "source": "apple-releases",
+   "kind": "release",
+   "title": "HomeView Software 27.3 (24V669)",
+   "url": "https://developer.apple.com/news/releases/release-20261210a/",
+   "date": "2026-12-11T02:00:00+08:00",
+   "summary": "",
+   "platform": "其他",
+   "version": "",
+   "stage": "",
+   "build": "",
+   "links": [
+    {
+     "text": "View downloads",
+     "url": "https://developer.apple.com/download/os"
+    }
+   ],
+   "first_seen": "2026-12-11T07:06:10+08:00"
+  },
   {
    "id": "https://developer.apple.com/news/?id=z7a901rb",
    "source": "apple-news",
@@ -9932,20 +9952,6 @@
    "repo": "SDWebImage/SDWebImage",
    "version": "5.21.6",
    "body": "See all tickets marked for the 5.21.6 release Fixes Fix the issue that thumbnail decoding will store the fulll image data into thumbnail key, which effect next time query from disk #3866 Changes Image cache query API for disk type, no longer write back image to memory cache automatically. Call storeImageToMemory if you need. Added support to encode APNG instead of GIF, when no animated image format provided #3867",
-   "first_seen": "2026-10-20T17:47:16+08:00"
-  },
-  {
-   "id": "https://github.com/Alamofire/Alamofire/releases/tag/5.11.1",
-   "source": "libs",
-   "kind": "lib",
-   "title": "Alamofire 5.11.1",
-   "url": "https://github.com/Alamofire/Alamofire/releases/tag/5.11.1",
-   "date": "2026-02-02T03:21:58Z",
-   "summary": "Fixed Fixes #3978 , a rare logical race that allowed the same response serializer to execute multiple times simultaneously, which would call the completion handler multiple times, leading to crashes w…",
-   "lib": "Alamofire",
-   "repo": "Alamofire/Alamofire",
-   "version": "5.11.1",
-   "body": "Fixed Fixes #3978 , a rare logical race that allowed the same response serializer to execute multiple times simultaneously, which would call the completion handler multiple times, leading to crashes when wrapping continuations. Fixed by Jon Shier in Pull Request #3999 .",
    "first_seen": "2026-10-20T17:47:16+08:00"
   }
  ],
