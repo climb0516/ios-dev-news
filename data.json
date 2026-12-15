@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T22:29:49+08:00",
+ "updated": "2026-12-15T22:08:57+08:00",
  "sources": [
   {
    "id": "apple-releases",
@@ -8,8 +8,8 @@
    "color": "#0a84ff",
    "ok": true,
    "error": "",
-   "count": 283,
-   "updated": "2026-12-14T22:29:49+08:00"
+   "count": 292,
+   "updated": "2026-12-15T22:08:57+08:00"
   },
   {
    "id": "apple-news",
@@ -19,7 +19,7 @@
    "ok": true,
    "error": "",
    "count": 60,
-   "updated": "2026-12-14T22:29:49+08:00"
+   "updated": "2026-12-15T22:08:57+08:00"
   },
   {
    "id": "swift-blog",
@@ -29,7 +29,7 @@
    "ok": true,
    "error": "",
    "count": 20,
-   "updated": "2026-12-14T22:29:49+08:00"
+   "updated": "2026-12-15T22:08:57+08:00"
   },
   {
    "id": "libs",
@@ -39,7 +39,7 @@
    "ok": true,
    "error": "",
    "count": 12,
-   "updated": "2026-12-14T22:29:49+08:00"
+   "updated": "2026-12-15T22:08:57+08:00"
   },
   {
    "id": "swift-evolution",
@@ -49,10 +49,239 @@
    "ok": true,
    "error": "",
    "count": 85,
-   "updated": "2026-12-14T22:29:49+08:00"
+   "updated": "2026-12-15T22:08:57+08:00"
   }
  ],
  "items": [
+  {
+   "id": "https://developer.apple.com/news/releases/release-20261214i/",
+   "source": "apple-releases",
+   "kind": "release",
+   "title": "App Store Connect Update",
+   "url": "https://developer.apple.com/news/releases/release-20261214i/",
+   "date": "2026-12-15T02:00:00+08:00",
+   "summary": "",
+   "platform": "其他",
+   "version": "",
+   "stage": "",
+   "build": "",
+   "links": [
+    {
+     "text": "View release notes",
+     "url": "https://developer.apple.com/app-store-connect/release-notes/"
+    }
+   ],
+   "first_seen": "2026-12-15T22:08:57+08:00"
+  },
+  {
+   "id": "https://developer.apple.com/news/releases/release-20261214h/",
+   "source": "apple-releases",
+   "kind": "release",
+   "title": "Xcode 27.3 (27C47)",
+   "url": "https://developer.apple.com/news/releases/release-20261214h/",
+   "date": "2026-12-15T02:00:00+08:00",
+   "summary": "",
+   "platform": "Xcode",
+   "version": "27.3",
+   "stage": "正式版",
+   "build": "27C47",
+   "links": [
+    {
+     "text": "View downloads",
+     "url": "https://developer.apple.com/download/applications"
+    },
+    {
+     "text": "View release notes",
+     "url": "https://developer.apple.com/go/?id=xcode-27_3-sdk-rn"
+    }
+   ],
+   "first_seen": "2026-12-15T22:08:57+08:00"
+  },
+  {
+   "id": "https://developer.apple.com/news/releases/release-20261214g/",
+   "source": "apple-releases",
+   "kind": "release",
+   "title": "iOS 27.3 (24C69)",
+   "url": "https://developer.apple.com/news/releases/release-20261214g/",
+   "date": "2026-12-15T02:00:00+08:00",
+   "summary": "",
+   "platform": "iOS",
+   "version": "27.3",
+   "stage": "正式版",
+   "build": "24C69",
+   "links": [
+    {
+     "text": "View downloads",
+     "url": "https://developer.apple.com/download/os/"
+    },
+    {
+     "text": "View release notes",
+     "url": "https://developer.apple.com/go/?id=ios-27_3-rn"
+    }
+   ],
+   "first_seen": "2026-12-15T22:08:57+08:00"
+  },
+  {
+   "id": "https://developer.apple.com/news/releases/release-20261214f/",
+   "source": "apple-releases",
+   "kind": "release",
+   "title": "iPadOS 27.3 (24C69)",
+   "url": "https://developer.apple.com/news/releases/release-20261214f/",
+   "date": "2026-12-15T02:00:00+08:00",
+   "summary": "",
+   "platform": "iPadOS",
+   "version": "27.3",
+   "stage": "正式版",
+   "build": "24C69",
+   "links": [
+    {
+     "text": "View downloads",
+     "url": "https://developer.apple.com/download/os/"
+    },
+    {
+     "text": "View release notes",
+     "url": "https://developer.apple.com/go/?id=ipados-27_3-rn"
+    }
+   ],
+   "first_seen": "2026-12-15T22:08:57+08:00"
+  },
+  {
+   "id": "https://developer.apple.com/news/releases/release-20261214e/",
+   "source": "apple-releases",
+   "kind": "release",
+   "title": "macOS 27.3 (26C62)",
+   "url": "https://developer.apple.com/news/releases/release-20261214e/",
+   "date": "2026-12-15T02:00:00+08:00",
+   "summary": "",
+   "platform": "macOS",
+   "version": "27.3",
+   "stage": "正式版",
+   "build": "26C62",
+   "links": [
+    {
+     "text": "View downloads",
+     "url": "https://developer.apple.com/download/os/"
+    },
+    {
+     "text": "View release notes",
+     "url": "https://developer.apple.com/go/?id=macos-27_3-rn"
+    }
+   ],
+   "first_seen": "2026-12-15T22:08:57+08:00"
+  },
+  {
+   "id": "https://developer.apple.com/news/releases/release-20261214d/",
+   "source": "apple-releases",
+   "kind": "release",
+   "title": "tvOS 27.3 (24K312)",
+   "url": "https://developer.apple.com/news/releases/release-20261214d/",
+   "date": "2026-12-15T02:00:00+08:00",
+   "summary": "",
+   "platform": "tvOS",
+   "version": "27.3",
+   "stage": "正式版",
+   "build": "24K312",
+   "links": [
+    {
+     "text": "View downloads",
+     "url": "https://developer.apple.com/download/os/"
+    },
+    {
+     "text": "View release notes",
+     "url": "https://developer.apple.com/go/?id=tvos-27_3-rn"
+    }
+   ],
+   "first_seen": "2026-12-15T22:08:57+08:00"
+  },
+  {
+   "id": "https://developer.apple.com/news/releases/release-20261214c/",
+   "source": "apple-releases",
+   "kind": "release",
+   "title": "visionOS 27.3 (24N311)",
+   "url": "https://developer.apple.com/news/releases/release-20261214c/",
+   "date": "2026-12-15T02:00:00+08:00",
+   "summary": "",
+   "platform": "visionOS",
+   "version": "27.3",
+   "stage": "正式版",
+   "build": "24N311",
+   "links": [
+    {
+     "text": "View downloads",
+     "url": "https://developer.apple.com/download/os/"
+    },
+    {
+     "text": "View release notes",
+     "url": "https://developer.apple.com/go/?id=visionos-27_3-rn"
+    }
+   ],
+   "first_seen": "2026-12-15T22:08:57+08:00"
+  },
+  {
+   "id": "https://developer.apple.com/news/releases/release-20261214b/",
+   "source": "apple-releases",
+   "kind": "release",
+   "title": "watchOS 27.3 (24S310)",
+   "url": "https://developer.apple.com/news/releases/release-20261214b/",
+   "date": "2026-12-15T02:00:00+08:00",
+   "summary": "",
+   "platform": "watchOS",
+   "version": "27.3",
+   "stage": "正式版",
+   "build": "24S310",
+   "links": [
+    {
+     "text": "View downloads",
+     "url": "https://developer.apple.com/download/os/"
+    },
+    {
+     "text": "View release notes",
+     "url": "https://developer.apple.com/go/?id=watchos-27_3-rn"
+    }
+   ],
+   "first_seen": "2026-12-15T22:08:57+08:00"
+  },
+  {
+   "id": "https://developer.apple.com/news/releases/release-20261214a/",
+   "source": "apple-releases",
+   "kind": "release",
+   "title": "iPadOS 26.7.4 (23H226)",
+   "url": "https://developer.apple.com/news/releases/release-20261214a/",
+   "date": "2026-12-15T02:00:00+08:00",
+   "summary": "",
+   "platform": "iPadOS",
+   "version": "26.7.4",
+   "stage": "正式版",
+   "build": "23H226",
+   "links": [
+    {
+     "text": "View downloads",
+     "url": "https://developer.apple.com/download/os"
+    }
+   ],
+   "first_seen": "2026-12-15T22:08:57+08:00"
+  },
+  {
+   "id": "https://developer.apple.com/news/scale-subscriptions-with-group-purchases",
+   "source": "apple-news",
+   "kind": "news",
+   "title": "Scale your subscriptions with Group Purchases",
+   "url": "https://developer.apple.com/news/scale-subscriptions-with-group-purchases",
+   "date": "2026-12-15T01:00:52+08:00",
+   "summary": "Bring your app’s subscription to more people with groups. Starting today, subscribers can buy multiple seats of your auto-renewable subscription in a single Apple In-App Purchase, then invite others t…",
+   "body": "Bring your app’s subscription to more people with groups. Starting today, subscribers can buy multiple seats of your auto-renewable subscription in a single Apple In-App Purchase, then invite others to join.",
+   "first_seen": "2026-12-15T22:08:57+08:00"
+  },
+  {
+   "id": "https://developer.apple.com/news/migrate-users-with-app-replacement",
+   "source": "apple-news",
+   "kind": "news",
+   "title": "Migrate your current users to a new app with App Replacement",
+   "url": "https://developer.apple.com/news/migrate-users-with-app-replacement",
+   "date": "2026-12-15T01:00:24+08:00",
+   "summary": "Starting with iOS 27.2 and iPadOS 27.2, App Replacement lets you move your existing users to a new replacement app with the same purpose and functionality.",
+   "first_seen": "2026-12-15T22:08:57+08:00"
+  },
   {
    "id": "https://developer.apple.com/news/releases/release-20261210a/",
    "source": "apple-releases",
@@ -9826,132 +10055,6 @@
    "date": "2026-03-24T00:45:37+08:00",
    "summary": "Join the worldwide developer community online for a week of technology, creativity, and community. Be there for the reveal of the latest Apple tools, frameworks, and features. Learn to elevate your ap…",
    "body": "Join the worldwide developer community online for a week of technology, creativity, and community. Be there for the reveal of the latest Apple tools, frameworks, and features. Learn to elevate your apps and games through video sessions hosted by Apple engineers and designers. Engage with Apple experts in labs and connect with the worldwide developer community. All online and free. Learn more about WWDC26",
-   "first_seen": "2026-10-20T17:47:16+08:00"
-  },
-  {
-   "id": "https://developer.apple.com/news/?id=yts4l6mh",
-   "source": "apple-news",
-   "kind": "news",
-   "title": "Apple Developer is now on bilibili and LinkedIn",
-   "url": "https://developer.apple.com/news/?id=yts4l6mh",
-   "date": "2026-03-18T00:30:01+08:00",
-   "summary": "Check out Apple Developer on bilibili and LinkedIn to learn about the latest news, announcements, videos, and events — including the Worldwide Developers Conference and Meet with Apple activities — fo…",
-   "body": "Check out Apple Developer on bilibili and LinkedIn to learn about the latest news, announcements, videos, and events — including the Worldwide Developers Conference and Meet with Apple activities — for the developer community. Follow on bilibili Follow on LinkedIn",
-   "first_seen": "2026-10-20T17:47:16+08:00"
-  },
-  {
-   "id": "https://developer.apple.com/news/?id=dadukodv",
-   "source": "apple-news",
-   "kind": "news",
-   "title": "Adjustments to the China storefront of the App Store on iOS and iPadOS",
-   "url": "https://developer.apple.com/news/?id=dadukodv",
-   "date": "2026-03-13T09:00:21+08:00",
-   "summary": "Apple is making changes to the App Store in China following discussions with the Chinese regulator. As of March 15, 2026, changes will be made to the commission rates that apply to the China mainland …",
-   "body": "Apple is making changes to the App Store in China following discussions with the Chinese regulator. As of March 15, 2026, changes will be made to the commission rates that apply to the China mainland storefront of the App Store on iOS and iPadOS. The commission rate for standard Apple In-App Purchase and paid app transactions will be 25%. Currently, the rate is 30%. The commission rate for qualifying Apple In-App Purchase transactions under the App Store Small Business Program and Mini Apps Partner Program, and for auto-renewals of Apple In-App Purchase subscriptions after the first year, will be 12%. Currently, the rate is 15%. Signing the updated terms by March 15 is not required to receive the benefit of these commission rate changes starting that date. We strive for iOS and iPadOS to b…",
-   "first_seen": "2026-10-20T17:47:16+08:00"
-  },
-  {
-   "id": "https://swift.org/blog/building-privacy-first-analytics-with-swift/",
-   "source": "swift-blog",
-   "kind": "blog",
-   "title": "Swift at scale: building the TelemetryDeck analytics service",
-   "url": "https://swift.org/blog/building-privacy-first-analytics-with-swift/",
-   "date": "2026-03-06T07:00:00-04:00",
-   "summary": "TelemetryDeck is an app analytics service specifically for developers, designed to manage usage analytics that are anonymized, privacy-focused, and really easy to use. TelemetryDeck is managing the da…",
-   "first_seen": "2026-10-20T17:47:16+08:00"
-  },
-  {
-   "id": "https://www.swift.org/blog/building-privacy-first-analytics-with-swift/",
-   "source": "swift-blog",
-   "kind": "blog",
-   "title": "Swift at scale: building the TelemetryDeck analytics service",
-   "url": "https://www.swift.org/blog/building-privacy-first-analytics-with-swift/",
-   "date": "2026-03-06T07:00:00-04:00",
-   "summary": "TelemetryDeck is an app analytics service specifically for developers, designed to manage usage analytics that are anonymized, privacy-focused, and really easy to use. TelemetryDeck is managing the da…",
-   "body": "TelemetryDeck is an app analytics service specifically for developers, designed to manage usage analytics that are anonymized, privacy-focused, and really easy to use. TelemetryDeck is managing the data of over 16 million people every month, helping thousands of app publishers improve their products, and we’re doing it all with a Swift-based infrastructure. The decision to go with Swift brought a lot of unexpected advantages for us. We come from a world of iOS in the frontend, Python, Node, or Ruby in the backend for server-based applications. Compared to these languages and frameworks, Swift …",
-   "first_seen": "2026-10-21T05:43:15+08:00"
-  },
-  {
-   "id": "https://swift.org/blog/whats-new-in-swift-february-2026/",
-   "source": "swift-blog",
-   "kind": "blog",
-   "title": "What's new in Swift: February 2026 Edition",
-   "url": "https://swift.org/blog/whats-new-in-swift-february-2026/",
-   "date": "2026-03-02T10:05:00-04:00",
-   "summary": "Welcome to this edition of “What’s New in Swift,” where we share interesting projects and updates in the Swift community that deserve visibility to a broader audience. FOSDEM is the largest open sourc…",
-   "first_seen": "2026-10-20T17:47:16+08:00"
-  },
-  {
-   "id": "https://www.swift.org/blog/whats-new-in-swift-february-2026/",
-   "source": "swift-blog",
-   "kind": "blog",
-   "title": "What's new in Swift: February 2026 Edition",
-   "url": "https://www.swift.org/blog/whats-new-in-swift-february-2026/",
-   "date": "2026-03-02T10:05:00-04:00",
-   "summary": "Welcome to this edition of “What’s New in Swift,” where we share interesting projects and updates in the Swift community that deserve visibility to a broader audience. FOSDEM is the largest open sourc…",
-   "body": "Welcome to this edition of “What’s New in Swift,” where we share interesting projects and updates in the Swift community that deserve visibility to a broader audience. FOSDEM is the largest open source conference in the world, and this year Swift was featured in talks across multiple tracks and a dedicated pre-conference event. Here’s a report from the Swift community: Hey there! Karen Chu here. 👋 I help grow and support the Swift open source community, and one of my favorite things has been increasing Swift’s participation in open source events. As a follow-up to Swift’s presence at FOSDEM la…",
-   "first_seen": "2026-10-21T05:43:15+08:00"
-  },
-  {
-   "id": "https://github.com/SDWebImage/SDWebImage/releases/tag/5.21.7",
-   "source": "libs",
-   "kind": "lib",
-   "title": "SDWebImage 5.21.7 · 5.21 Patch",
-   "url": "https://github.com/SDWebImage/SDWebImage/releases/tag/5.21.7",
-   "date": "2026-02-26T07:38:04Z",
-   "summary": "See all tickets marked for the 5.21.7 release Fixes Fix AppKit SDImageCoderHelper does not use APNG instead of GIF for animated image creation #3870 #3871 @ijunfly",
-   "lib": "SDWebImage",
-   "repo": "SDWebImage/SDWebImage",
-   "version": "5.21.7",
-   "first_seen": "2026-10-20T17:47:16+08:00"
-  },
-  {
-   "id": "https://swift.org/blog/swift-system-metrics-1.0-released/",
-   "source": "swift-blog",
-   "kind": "blog",
-   "title": "Announcing Swift System Metrics 1.0: Process-Level Monitoring",
-   "url": "https://swift.org/blog/swift-system-metrics-1.0-released/",
-   "date": "2026-02-20T06:00:00-04:00",
-   "summary": "We are excited to announce the 1.0 release of Swift System Metrics , a Swift package that collects process-level system metrics like CPU utilization time and memory usage. Swift System Metrics runs on…",
-   "first_seen": "2026-10-20T17:47:16+08:00"
-  },
-  {
-   "id": "https://www.swift.org/blog/swift-system-metrics-1.0-released/",
-   "source": "swift-blog",
-   "kind": "blog",
-   "title": "Announcing Swift System Metrics 1.0: Process-Level Monitoring",
-   "url": "https://www.swift.org/blog/swift-system-metrics-1.0-released/",
-   "date": "2026-02-20T06:00:00-04:00",
-   "summary": "We are excited to announce the 1.0 release of Swift System Metrics , a Swift package that collects process-level system metrics like CPU utilization time and memory usage. Swift System Metrics runs on…",
-   "body": "We are excited to announce the 1.0 release of Swift System Metrics , a Swift package that collects process-level system metrics like CPU utilization time and memory usage. Swift System Metrics runs on both Linux and macOS, providing a common API across platforms. Swift System Metrics visualized in Grafana, demonstrating what's possible with real-time monitoring. Monitoring process metrics enables you to detect performance issues, optimize resource usage, and ensure your service remains reliable and cost-effective under varying loads. You can integrate Swift System Metrics into your service in …",
-   "first_seen": "2026-10-21T05:43:15+08:00"
-  },
-  {
-   "id": "https://github.com/Instagram/IGListKit/releases/tag/5.2.0",
-   "source": "libs",
-   "kind": "lib",
-   "title": "IGListKit 5.2.0",
-   "url": "https://github.com/Instagram/IGListKit/releases/tag/5.2.0",
-   "date": "2026-02-17T09:09:32Z",
-   "summary": "Enhancements Added a more defensive check for NaN values in item bounds when applying layout attributes in -[IGListCollectionViewLayout layoutAttributesForItemAtIndexPath:] . Minqi Ma (358fe894) Impro…",
-   "lib": "IGListKit",
-   "repo": "Instagram/IGListKit",
-   "version": "5.2.0",
-   "body": "Enhancements Added a more defensive check for NaN values in item bounds when applying layout attributes in -[IGListCollectionViewLayout layoutAttributesForItemAtIndexPath:] . Minqi Ma (358fe894) Improved assertion details in IGListAdapter+UICollectionView.m . Maxime Ollivier (7240131c) Formalized assertions that IGListAdapterDelegateAnnouncer is main-thread confined. Andrew Cuneo (7dddb0d4) Fixes An EXC_BAD_ACCESS crash in IGListSectionMap.m during IGListAdapter deallocation. Hoà V. DINH (d1ddab8e) A crash where an index value provided to -[IGListBindingSectionController sizeForItemAtIndex:] was out of bounds. Kaur Ishnoor (0a0b11bd)",
-   "first_seen": "2026-10-20T17:47:16+08:00"
-  },
-  {
-   "id": "https://github.com/SDWebImage/SDWebImage/releases/tag/5.21.6",
-   "source": "libs",
-   "kind": "lib",
-   "title": "SDWebImage 5.21.6 · 5.21 Patch",
-   "url": "https://github.com/SDWebImage/SDWebImage/releases/tag/5.21.6",
-   "date": "2026-02-06T14:39:33Z",
-   "summary": "See all tickets marked for the 5.21.6 release Fixes Fix the issue that thumbnail decoding will store the fulll image data into thumbnail key, which effect next time query from disk #3866 Changes Image…",
-   "lib": "SDWebImage",
-   "repo": "SDWebImage/SDWebImage",
-   "version": "5.21.6",
-   "body": "See all tickets marked for the 5.21.6 release Fixes Fix the issue that thumbnail decoding will store the fulll image data into thumbnail key, which effect next time query from disk #3866 Changes Image cache query API for disk type, no longer write back image to memory cache automatically. Call storeImageToMemory if you need. Added support to encode APNG instead of GIF, when no animated image format provided #3867",
    "first_seen": "2026-10-20T17:47:16+08:00"
   }
  ],
