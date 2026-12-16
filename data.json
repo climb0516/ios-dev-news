@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T22:08:57+08:00",
+ "updated": "2026-12-16T16:41:39+08:00",
  "sources": [
   {
    "id": "apple-releases",
@@ -8,8 +8,8 @@
    "color": "#0a84ff",
    "ok": true,
    "error": "",
-   "count": 292,
-   "updated": "2026-12-15T22:08:57+08:00"
+   "count": 298,
+   "updated": "2026-12-16T16:41:39+08:00"
   },
   {
    "id": "apple-news",
@@ -19,7 +19,7 @@
    "ok": true,
    "error": "",
    "count": 60,
-   "updated": "2026-12-15T22:08:57+08:00"
+   "updated": "2026-12-16T16:41:39+08:00"
   },
   {
    "id": "swift-blog",
@@ -29,7 +29,7 @@
    "ok": true,
    "error": "",
    "count": 20,
-   "updated": "2026-12-15T22:08:57+08:00"
+   "updated": "2026-12-16T16:41:39+08:00"
   },
   {
    "id": "libs",
@@ -39,7 +39,7 @@
    "ok": true,
    "error": "",
    "count": 12,
-   "updated": "2026-12-15T22:08:57+08:00"
+   "updated": "2026-12-16T16:41:39+08:00"
   },
   {
    "id": "swift-evolution",
@@ -49,10 +49,164 @@
    "ok": true,
    "error": "",
    "count": 85,
-   "updated": "2026-12-15T22:08:57+08:00"
+   "updated": "2026-12-16T16:41:39+08:00"
   }
  ],
  "items": [
+  {
+   "id": "https://developer.apple.com/news/get-ready-with-latest-beta-27-4",
+   "source": "apple-news",
+   "kind": "news",
+   "title": "Get ready with the latest beta releases",
+   "url": "https://developer.apple.com/news/get-ready-with-latest-beta-27-4",
+   "date": "2026-12-16T02:00:13+08:00",
+   "summary": "The beta versions of iOS 27.4, iPadOS 27.4, macOS 27.4, tvOS 27.4, visionOS 27.4, and watchOS 27.4 are now available.",
+   "first_seen": "2026-12-16T16:41:39+08:00"
+  },
+  {
+   "id": "https://developer.apple.com/news/releases/release-20261215f/",
+   "source": "apple-releases",
+   "kind": "release",
+   "title": "iOS 27.4 beta (24D5036h)",
+   "url": "https://developer.apple.com/news/releases/release-20261215f/",
+   "date": "2026-12-16T02:00:00+08:00",
+   "summary": "",
+   "platform": "iOS",
+   "version": "27.4",
+   "stage": "Beta",
+   "build": "24D5036h",
+   "links": [
+    {
+     "text": "View downloads",
+     "url": "https://developer.apple.com/download/os/"
+    },
+    {
+     "text": "View release notes",
+     "url": "https://developer.apple.com/go/?id=ios-27_4-rn"
+    }
+   ],
+   "first_seen": "2026-12-16T16:41:39+08:00"
+  },
+  {
+   "id": "https://developer.apple.com/news/releases/release-20261215e/",
+   "source": "apple-releases",
+   "kind": "release",
+   "title": "iPadOS 27.4 beta (24D5036h)",
+   "url": "https://developer.apple.com/news/releases/release-20261215e/",
+   "date": "2026-12-16T02:00:00+08:00",
+   "summary": "",
+   "platform": "iPadOS",
+   "version": "27.4",
+   "stage": "Beta",
+   "build": "24D5036h",
+   "links": [
+    {
+     "text": "View downloads",
+     "url": "https://developer.apple.com/download/os/"
+    },
+    {
+     "text": "View release notes",
+     "url": "https://developer.apple.com/go/?id=ipados-27_4-rn"
+    }
+   ],
+   "first_seen": "2026-12-16T16:41:39+08:00"
+  },
+  {
+   "id": "https://developer.apple.com/news/releases/release-20261215d/",
+   "source": "apple-releases",
+   "kind": "release",
+   "title": "macOS 27.4 beta (26D5036g)",
+   "url": "https://developer.apple.com/news/releases/release-20261215d/",
+   "date": "2026-12-16T02:00:00+08:00",
+   "summary": "",
+   "platform": "macOS",
+   "version": "27.4",
+   "stage": "Beta",
+   "build": "26D5036g",
+   "links": [
+    {
+     "text": "View downloads",
+     "url": "https://developer.apple.com/download/os/"
+    },
+    {
+     "text": "View release notes",
+     "url": "https://developer.apple.com/go/?id=macos-27_4-rn"
+    }
+   ],
+   "first_seen": "2026-12-16T16:41:39+08:00"
+  },
+  {
+   "id": "https://developer.apple.com/news/releases/release-20261215c/",
+   "source": "apple-releases",
+   "kind": "release",
+   "title": "tvOS 27.4 beta (24K5531f)",
+   "url": "https://developer.apple.com/news/releases/release-20261215c/",
+   "date": "2026-12-16T02:00:00+08:00",
+   "summary": "",
+   "platform": "tvOS",
+   "version": "27.4",
+   "stage": "Beta",
+   "build": "24K5531f",
+   "links": [
+    {
+     "text": "View downloads",
+     "url": "https://developer.apple.com/download/os/"
+    },
+    {
+     "text": "View release notes",
+     "url": "https://developer.apple.com/go/?id=tvos-27_4-rn"
+    }
+   ],
+   "first_seen": "2026-12-16T16:41:39+08:00"
+  },
+  {
+   "id": "https://developer.apple.com/news/releases/release-20261215b/",
+   "source": "apple-releases",
+   "kind": "release",
+   "title": "visionOS 27.4 beta (24N5531g)",
+   "url": "https://developer.apple.com/news/releases/release-20261215b/",
+   "date": "2026-12-16T02:00:00+08:00",
+   "summary": "",
+   "platform": "visionOS",
+   "version": "27.4",
+   "stage": "Beta",
+   "build": "24N5531g",
+   "links": [
+    {
+     "text": "View downloads",
+     "url": "https://developer.apple.com/download/os/"
+    },
+    {
+     "text": "View release notes",
+     "url": "https://developer.apple.com/go/?id=visionos-27_4-rn"
+    }
+   ],
+   "first_seen": "2026-12-16T16:41:39+08:00"
+  },
+  {
+   "id": "https://developer.apple.com/news/releases/release-20261215a/",
+   "source": "apple-releases",
+   "kind": "release",
+   "title": "watchOS 27.4 beta (24S5531e)",
+   "url": "https://developer.apple.com/news/releases/release-20261215a/",
+   "date": "2026-12-16T02:00:00+08:00",
+   "summary": "",
+   "platform": "watchOS",
+   "version": "27.4",
+   "stage": "Beta",
+   "build": "24S5531e",
+   "links": [
+    {
+     "text": "View downloads",
+     "url": "https://developer.apple.com/download/os/"
+    },
+    {
+     "text": "View release notes",
+     "url": "https://developer.apple.com/go/?id=watchos-27_4-rn"
+    }
+   ],
+   "first_seen": "2026-12-16T16:41:39+08:00"
+  },
   {
    "id": "https://developer.apple.com/news/releases/release-20261214i/",
    "source": "apple-releases",
@@ -9980,82 +10134,6 @@
    "summary": "Welcome to “What’s new in Swift,” a curated digest of releases, videos, and discussions in the Swift project and community. Swift 6.3 has been released , expanding Swift into new domains and improving…",
    "body": "Welcome to “What’s new in Swift,” a curated digest of releases, videos, and discussions in the Swift project and community. Swift 6.3 has been released , expanding Swift into new domains and improving developer ergonomics. A highlight of its release is work to improve cross-platform build tooling. Owen Voorhees shares an update on that effort: Hi! I’m Owen, a lead engineer on the Core Build team at Apple. Last year we shared our goal to bring Swift Build to Swift Package Manager, in an effort to deduplicate build technologies within the Swift ecosystem and deliver a consistent build experience…",
    "first_seen": "2026-10-21T05:43:15+08:00"
-  },
-  {
-   "id": "https://developer.apple.com/news/?id=fwswmjcn",
-   "source": "apple-news",
-   "kind": "news",
-   "title": "Updated Apple Developer Program License Agreement now available",
-   "url": "https://developer.apple.com/news/?id=fwswmjcn",
-   "date": "2026-03-31T09:00:15+08:00",
-   "summary": "The Apple Developer Program License Agreement has been revised to support new features, updated policies, and clarifications. Please review the changes and sign in to your account to accept the update…",
-   "body": "The Apple Developer Program License Agreement has been revised to support new features, updated policies, and clarifications. Please review the changes and sign in to your account to accept the updated terms. Definitions, Section 3.3.3(B), Section 3.3.7(K): Specified requirements for use of the Foveated Streaming framework and clarified data privacy requirements. Definitions, Section 3.3.3(Q): Specified requirements for use of the Family Controls framework. Definitions, Section 3.3.7(J): Specified requirements for use of the Accessory Notifications framework and Accessory Live Activities framework. Translations of the updated agreement will be available on the Apple Developer website within one month.",
-   "first_seen": "2026-10-20T17:47:16+08:00"
-  },
-  {
-   "id": "https://developer.apple.com/news/?id=z8vzrgzx",
-   "source": "apple-news",
-   "kind": "news",
-   "title": "Get ready with the latest beta releases",
-   "url": "https://developer.apple.com/news/?id=z8vzrgzx",
-   "date": "2026-03-30T22:00:14+08:00",
-   "summary": "The beta versions of iOS 26.5, iPadOS 26.5, macOS 26.5, tvOS 26.5, visionOS 26.5, and watchOS 26.5 are now available. Get your apps ready by confirming they work as expected on these releases. And mak…",
-   "body": "The beta versions of iOS 26.5, iPadOS 26.5, macOS 26.5, tvOS 26.5, visionOS 26.5, and watchOS 26.5 are now available. Get your apps ready by confirming they work as expected on these releases. And make sure to build and test with Xcode 26.5 beta to take advantage of the advancements in the latest SDKs. View downloads and release notes Learn about testing a beta OS Learn about sending feedback",
-   "first_seen": "2026-10-20T17:47:16+08:00"
-  },
-  {
-   "id": "https://developer.apple.com/news/?id=nyqbfz1y",
-   "source": "apple-news",
-   "kind": "news",
-   "title": "Update on regulated medical device apps in the European Economic Area, United Kingdom, and United States",
-   "url": "https://developer.apple.com/news/?id=nyqbfz1y",
-   "date": "2026-03-27T06:05:24+08:00",
-   "summary": "To provide additional transparency to customers, the App Store will now display whether an app is a regulated medical device on its product page in the European Economic Area (EEA) , United Kingdom , …",
-   "body": "To provide additional transparency to customers, the App Store will now display whether an app is a regulated medical device on its product page in the European Economic Area (EEA) , United Kingdom , or United States. Regulated medical device apps are those that function on their own or as part of a system for a range of medical purposes, including diagnosis, prevention, monitoring, and treatment of diseases and physiological conditions. These apps may require registration or authorization from regulatory bodies, such as the U.S. Food and Drug Administration (FDA). If you distribute in the EEA, UK, or U.S. and your app meets either of the following criteria, you’ll need to provide a regulated medical device status in App Store Connect, along with relevant regulatory information, such as co…",
-   "first_seen": "2026-10-20T17:47:16+08:00"
-  },
-  {
-   "id": "https://developer.apple.com/news/?id=hh6v4b55",
-   "source": "apple-news",
-   "kind": "news",
-   "title": "New In-App Purchase and subscription data now available in Analytics",
-   "url": "https://developer.apple.com/news/?id=hh6v4b55",
-   "date": "2026-03-25T21:10:49+08:00",
-   "summary": "Analytics in App Store Connect receives its biggest update since its launch, including a refreshed user experience that makes it easier to measure the performance of your apps and games. Updates inclu…",
-   "body": "Analytics in App Store Connect receives its biggest update since its launch, including a refreshed user experience that makes it easier to measure the performance of your apps and games. Updates include: More than 100 new metrics. Now you can access monetization and subscription data in Analytics to better understand the performance of your In-App Purchases and offers. New cohort capabilities. Analyze user behavior based on common attributes — such as download date, download source, offer start date, and more — to measure how a particular group of users performs over time. For example, if you’ve expanded your app to a new region, you can monitor how long it takes users in that region to make a purchase compared to other more established regions. Cohort data is aggregated to ensure user pri…",
-   "first_seen": "2026-10-20T17:47:16+08:00"
-  },
-  {
-   "id": "https://swift.org/blog/swift-6.3-released/",
-   "source": "swift-blog",
-   "kind": "blog",
-   "title": "Swift 6.3 Released",
-   "url": "https://swift.org/blog/swift-6.3-released/",
-   "date": "2026-03-24T06:00:00-04:00",
-   "summary": "Swift is designed to be the language you reach for at every layer of the software stack. Whether you’re building embedded firmware, internet-scale services, or full-featured mobile apps, Swift deliver…",
-   "first_seen": "2026-10-20T17:47:16+08:00"
-  },
-  {
-   "id": "https://www.swift.org/blog/swift-6.3-released/",
-   "source": "swift-blog",
-   "kind": "blog",
-   "title": "Swift 6.3 Released",
-   "url": "https://www.swift.org/blog/swift-6.3-released/",
-   "date": "2026-03-24T06:00:00-04:00",
-   "summary": "Swift is designed to be the language you reach for at every layer of the software stack. Whether you’re building embedded firmware, internet-scale services, or full-featured mobile apps, Swift deliver…",
-   "body": "Swift is designed to be the language you reach for at every layer of the software stack. Whether you’re building embedded firmware, internet-scale services, or full-featured mobile apps, Swift delivers strong safety guarantees, performance control when you need it, and expressive language features and APIs. Swift 6.3 makes these benefits more accessible across the stack. This release expands Swift into new domains and improves developer ergonomics across the board, featuring: More flexible C interoperability Improvements to cross-platform build tooling Improvements for using Swift in embedded …",
-   "first_seen": "2026-10-21T05:43:15+08:00"
-  },
-  {
-   "id": "https://developer.apple.com/news/?id=yi8qj25k",
-   "source": "apple-news",
-   "kind": "news",
-   "title": "WWDC26: June 8-12, 2026",
-   "url": "https://developer.apple.com/news/?id=yi8qj25k",
-   "date": "2026-03-24T00:45:37+08:00",
-   "summary": "Join the worldwide developer community online for a week of technology, creativity, and community. Be there for the reveal of the latest Apple tools, frameworks, and features. Learn to elevate your ap…",
-   "body": "Join the worldwide developer community online for a week of technology, creativity, and community. Be there for the reveal of the latest Apple tools, frameworks, and features. Learn to elevate your apps and games through video sessions hosted by Apple engineers and designers. Engage with Apple experts in labs and connect with the worldwide developer community. All online and free. Learn more about WWDC26",
-   "first_seen": "2026-10-20T17:47:16+08:00"
   }
  ],
  "libs": [
@@ -10520,10 +10598,10 @@
   {
    "id": "SE-0572",
    "title": "Dynamic Casting of Noncopyable Values",
-   "state": "activeReview",
+   "state": "accepted",
    "version": "",
-   "start": "2026-12-08T00:00:00Z",
-   "end": "2026-12-15T00:00:00Z",
+   "start": "",
+   "end": "",
    "url": "https://github.com/swiftlang/swift-evolution/blob/main/proposals/0572-dynamic-casting-of-noncopyable-values.md",
    "summary": "Expands support for noncopyable values:",
    "authors": [
@@ -10540,6 +10618,10 @@
     {
      "name": "review",
      "url": "https://forums.swift.org/t/se-0572-dynamic-casting-of-noncopyable-values/91517"
+    },
+    {
+     "name": "acceptance",
+     "url": "https://forums.swift.org/t/accepted-se-0572-dynamic-casting-of-noncopyable-values/91742"
     }
    ]
   },
@@ -10625,10 +10707,10 @@
   {
    "id": "SE-0568",
    "title": "Task cancellation scopes",
-   "state": "activeReview",
+   "state": "accepted",
    "version": "",
-   "start": "2026-11-19T00:00:00Z",
-   "end": "2026-12-02T00:00:00Z",
+   "start": "",
+   "end": "",
    "url": "https://github.com/swiftlang/swift-evolution/blob/main/proposals/0568-task-cancellation-scopes.md",
    "summary": "Introduces `withTaskCancellationScope` and `TaskCancellationScope`. A scope makes a part of a task cancellable on its own without cancelling the entire task. This allows libraries to cancel an operation without creating …",
    "authors": [
@@ -10646,16 +10728,20 @@
     {
      "name": "review",
      "url": "https://forums.swift.org/t/se-0568-task-cancellation-scopes/90920"
+    },
+    {
+     "name": "acceptance",
+     "url": "https://forums.swift.org/t/accepted-se-0568-task-cancellation-scopes/91740"
     }
    ]
   },
   {
    "id": "SE-0567",
    "title": "Relaxed floating-point operators",
-   "state": "activeReview",
+   "state": "accepted",
    "version": "",
-   "start": "2026-11-17T00:00:00Z",
-   "end": "2026-12-01T00:00:00Z",
+   "start": "",
+   "end": "",
    "url": "https://github.com/swiftlang/swift-evolution/blob/main/proposals/0567-relaxed-floating-point-operators.md",
    "summary": "Define operators on floating-point types that permit the compiler to apply \"normal\" algebraic transformations that make it easier for users to explicitly trade-off bitwise reproducibility for improved performance.",
    "authors": [
@@ -10672,6 +10758,10 @@
     {
      "name": "review",
      "url": "https://forums.swift.org/t/se-0567-relaxed-floating-point-operators/90842"
+    },
+    {
+     "name": "acceptance",
+     "url": "https://forums.swift.org/t/accepted-se-0567-relaxed-floating-point-operators/91743"
     }
    ]
   },
