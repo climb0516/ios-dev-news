@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:13:42+08:00",
+ "updated": "2026-12-17T14:06:17+08:00",
  "sources": [
   {
    "id": "apple-releases",
@@ -9,7 +9,7 @@
    "ok": true,
    "error": "",
    "count": 298,
-   "updated": "2026-12-17T05:13:42+08:00"
+   "updated": "2026-12-17T14:06:17+08:00"
   },
   {
    "id": "apple-news",
@@ -19,7 +19,7 @@
    "ok": true,
    "error": "",
    "count": 60,
-   "updated": "2026-12-17T05:13:42+08:00"
+   "updated": "2026-12-17T14:06:17+08:00"
   },
   {
    "id": "swift-blog",
@@ -29,7 +29,7 @@
    "ok": true,
    "error": "",
    "count": 20,
-   "updated": "2026-12-17T05:13:42+08:00"
+   "updated": "2026-12-17T14:06:17+08:00"
   },
   {
    "id": "libs",
@@ -39,7 +39,7 @@
    "ok": true,
    "error": "",
    "count": 12,
-   "updated": "2026-12-17T05:13:42+08:00"
+   "updated": "2026-12-17T14:06:17+08:00"
   },
   {
    "id": "swift-evolution",
@@ -48,8 +48,8 @@
    "color": "#f05138",
    "ok": true,
    "error": "",
-   "count": 85,
-   "updated": "2026-12-17T05:13:42+08:00"
+   "count": 87,
+   "updated": "2026-12-17T14:06:17+08:00"
   }
  ],
  "items": [
@@ -10595,6 +10595,59 @@
   }
  ],
  "evolution": [
+  {
+   "id": "SE-0574",
+   "title": "Synchronous `withTaskCancellationHandler` and `withTaskPriorityEscalationHandler`",
+   "state": "activeReview",
+   "version": "",
+   "start": "2026-12-16T00:00:00Z",
+   "end": "2027-01-05T00:00:00Z",
+   "url": "https://github.com/swiftlang/swift-evolution/blob/main/proposals/0574-sync-cancellation-escalation-handlers.md",
+   "summary": "Introduces synchronous overloads of the `withTaskCancellationHandler` and `withTaskPriorityEscalationHandler` functions for use in sync code, which nevertheless may be executing inside of a Swift Concurrency task context…",
+   "authors": [
+    "Yaroslav Petryk",
+    "Konrad Malawski"
+   ],
+   "review_manager": [
+    "John McCall"
+   ],
+   "discussions": [
+    {
+     "name": "pitch",
+     "url": "https://forums.swift.org/t/synchronous-overload-of-withtaskcancellationhandler/90894"
+    },
+    {
+     "name": "review",
+     "url": "https://forums.swift.org/t/se-0574-synchronous-withtaskcancellationhandler-and-withtaskpriorityescalationhandler/91774"
+    }
+   ]
+  },
+  {
+   "id": "SE-0573",
+   "title": "Modernize imported C arrays",
+   "state": "activeReview",
+   "version": "",
+   "start": "2026-12-16T00:00:00Z",
+   "end": "2027-01-06T00:00:00Z",
+   "url": "https://github.com/swiftlang/swift-evolution/blob/main/proposals/0573-import-inline-arrays.md",
+   "summary": "C, C++, and Objective-C APIs which use fixed-length C arrays can now be imported using the `InlineArray` type when supported by the target platform.",
+   "authors": [
+    "Becca Royal-Gordon"
+   ],
+   "review_manager": [
+    "Doug Gregor"
+   ],
+   "discussions": [
+    {
+     "name": "pitch",
+     "url": "https://forums.swift.org/t/pitch-modernize-imported-c-arrays/88633"
+    },
+    {
+     "name": "review",
+     "url": "https://forums.swift.org/t/se-0573-modernize-imported-c-arrays/91773"
+    }
+   ]
+  },
   {
    "id": "SE-0572",
    "title": "Dynamic Casting of Noncopyable Values",
