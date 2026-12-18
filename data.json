@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:59:38+08:00",
+ "updated": "2026-12-19T06:10:04+08:00",
  "sources": [
   {
    "id": "apple-releases",
@@ -9,7 +9,7 @@
    "ok": true,
    "error": "",
    "count": 298,
-   "updated": "2026-12-18T20:59:38+08:00"
+   "updated": "2026-12-19T06:10:04+08:00"
   },
   {
    "id": "apple-news",
@@ -19,7 +19,7 @@
    "ok": true,
    "error": "",
    "count": 60,
-   "updated": "2026-12-18T20:59:38+08:00"
+   "updated": "2026-12-19T06:10:04+08:00"
   },
   {
    "id": "swift-blog",
@@ -29,7 +29,7 @@
    "ok": true,
    "error": "",
    "count": 20,
-   "updated": "2026-12-18T20:59:38+08:00"
+   "updated": "2026-12-19T06:10:04+08:00"
   },
   {
    "id": "libs",
@@ -39,7 +39,7 @@
    "ok": true,
    "error": "",
    "count": 12,
-   "updated": "2026-12-18T20:59:38+08:00"
+   "updated": "2026-12-19T06:10:04+08:00"
   },
   {
    "id": "swift-evolution",
@@ -49,10 +49,20 @@
    "ok": true,
    "error": "",
    "count": 87,
-   "updated": "2026-12-18T20:59:38+08:00"
+   "updated": "2026-12-19T06:10:04+08:00"
   }
  ],
  "items": [
+  {
+   "id": "https://developer.apple.com/news/?id=35iax50x",
+   "source": "apple-news",
+   "kind": "news",
+   "title": "Dive into agentic coding",
+   "url": "https://developer.apple.com/news/?id=35iax50x",
+   "date": "2026-12-19T04:00:07+08:00",
+   "summary": "Explore what it takes to work effectively with agents.",
+   "first_seen": "2026-12-19T06:10:04+08:00"
+  },
   {
    "id": "https://www.swift.org/blog/swift-sdk-for-mcp-reaches-1.0/",
    "source": "swift-blog",
@@ -10123,16 +10133,6 @@
    "date": "2026-03-31T21:00:33+08:00",
    "summary": "To help your apps and games reach more people worldwide — especially in India — App Store Connect now supports localized metadata for 11 new languages, bringing the total number of supported localizat…",
    "body": "To help your apps and games reach more people worldwide — especially in India — App Store Connect now supports localized metadata for 11 new languages, bringing the total number of supported localizations to 50. The new languages include Bangla, Gujarati, Kannada, Malayalam, Marathi, Odia, Punjabi, Slovenian, Tamil, Telugu, and Urdu. You can now provide localized metadata — such as your app name, description, screenshots, and more — in App Store Connect. When you localize your metadata, it helps make your app relevant to potential users across languages and cultures, and provides an opportunity to grow your business. You can add localized metadata with your next version submission for each platform you support and use new localized App Store badges in your marketing communications. Learn h…",
-   "first_seen": "2026-10-20T17:47:16+08:00"
-  },
-  {
-   "id": "https://swift.org/blog/whats-new-in-swift-march-2026/",
-   "source": "swift-blog",
-   "kind": "blog",
-   "title": "What's new in Swift: March 2026 Edition",
-   "url": "https://swift.org/blog/whats-new-in-swift-march-2026/",
-   "date": "2026-03-31T10:30:00-04:00",
-   "summary": "Welcome to “What’s new in Swift,” a curated digest of releases, videos, and discussions in the Swift project and community. Swift 6.3 has been released , expanding Swift into new domains and improving…",
    "first_seen": "2026-10-20T17:47:16+08:00"
   }
  ],
