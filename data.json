@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T06:10:04+08:00",
+ "updated": "2026-12-19T13:27:01+08:00",
  "sources": [
   {
    "id": "apple-releases",
@@ -9,7 +9,7 @@
    "ok": true,
    "error": "",
    "count": 298,
-   "updated": "2026-12-19T06:10:04+08:00"
+   "updated": "2026-12-19T13:27:01+08:00"
   },
   {
    "id": "apple-news",
@@ -19,7 +19,7 @@
    "ok": true,
    "error": "",
    "count": 60,
-   "updated": "2026-12-19T06:10:04+08:00"
+   "updated": "2026-12-19T13:27:01+08:00"
   },
   {
    "id": "swift-blog",
@@ -29,7 +29,7 @@
    "ok": true,
    "error": "",
    "count": 20,
-   "updated": "2026-12-19T06:10:04+08:00"
+   "updated": "2026-12-19T13:27:01+08:00"
   },
   {
    "id": "libs",
@@ -39,7 +39,7 @@
    "ok": true,
    "error": "",
    "count": 12,
-   "updated": "2026-12-19T06:10:04+08:00"
+   "updated": "2026-12-19T13:27:01+08:00"
   },
   {
    "id": "swift-evolution",
@@ -49,7 +49,7 @@
    "ok": true,
    "error": "",
    "count": 87,
-   "updated": "2026-12-19T06:10:04+08:00"
+   "updated": "2026-12-19T13:27:01+08:00"
   }
  ],
  "items": [
@@ -62,6 +62,17 @@
    "date": "2026-12-19T04:00:07+08:00",
    "summary": "Explore what it takes to work effectively with agents.",
    "first_seen": "2026-12-19T06:10:04+08:00"
+  },
+  {
+   "id": "https://www.swift.org/blog/whats-new-in-swift-december-2026/",
+   "source": "swift-blog",
+   "kind": "blog",
+   "title": "What's new in Swift: December 2026 Edition",
+   "url": "https://www.swift.org/blog/whats-new-in-swift-december-2026/",
+   "date": "2026-12-18T09:30:00-04:00",
+   "summary": "Welcome to “What’s new in Swift,” a curated digest of releases, videos, and discussions in the Swift project and community. To start things off, our guest contributor shares the story of building a re…",
+   "body": "Welcome to “What’s new in Swift,” a curated digest of releases, videos, and discussions in the Swift project and community. To start things off, our guest contributor shares the story of building a real-time object detector in Swift and how it compares to an earlier version written in Python: Hi, I’m Mihai. Earlier this year I blogged about running Swift on an NVIDIA Jetson for AI inference, and I’ve been running it ever since. It started with a simple problem: I park my motorcycle on the street and wanted to know if anyone was messing with it or riding off with it. I have a $20 Wi-Fi camera i…",
+   "first_seen": "2026-12-19T13:27:01+08:00"
   },
   {
    "id": "https://www.swift.org/blog/swift-sdk-for-mcp-reaches-1.0/",
@@ -10123,17 +10134,6 @@
     }
    ],
    "first_seen": "2026-12-01T10:34:10+08:00"
-  },
-  {
-   "id": "https://developer.apple.com/news/?id=97t4mt64",
-   "source": "apple-news",
-   "kind": "news",
-   "title": "App Store expands support to 11 new languages",
-   "url": "https://developer.apple.com/news/?id=97t4mt64",
-   "date": "2026-03-31T21:00:33+08:00",
-   "summary": "To help your apps and games reach more people worldwide — especially in India — App Store Connect now supports localized metadata for 11 new languages, bringing the total number of supported localizat…",
-   "body": "To help your apps and games reach more people worldwide — especially in India — App Store Connect now supports localized metadata for 11 new languages, bringing the total number of supported localizations to 50. The new languages include Bangla, Gujarati, Kannada, Malayalam, Marathi, Odia, Punjabi, Slovenian, Tamil, Telugu, and Urdu. You can now provide localized metadata — such as your app name, description, screenshots, and more — in App Store Connect. When you localize your metadata, it helps make your app relevant to potential users across languages and cultures, and provides an opportunity to grow your business. You can add localized metadata with your next version submission for each platform you support and use new localized App Store badges in your marketing communications. Learn h…",
-   "first_seen": "2026-10-20T17:47:16+08:00"
   }
  ],
  "libs": [
