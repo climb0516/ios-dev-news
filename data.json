@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:20:38+08:00",
+ "updated": "2026-12-23T07:18:10+08:00",
  "sources": [
   {
    "id": "apple-releases",
@@ -8,8 +8,8 @@
    "color": "#0a84ff",
    "ok": true,
    "error": "",
-   "count": 309,
-   "updated": "2026-12-22T22:20:38+08:00"
+   "count": 315,
+   "updated": "2026-12-23T07:18:10+08:00"
   },
   {
    "id": "apple-news",
@@ -19,7 +19,7 @@
    "ok": true,
    "error": "",
    "count": 60,
-   "updated": "2026-12-22T22:20:38+08:00"
+   "updated": "2026-12-23T07:18:10+08:00"
   },
   {
    "id": "swift-blog",
@@ -29,7 +29,7 @@
    "ok": true,
    "error": "",
    "count": 20,
-   "updated": "2026-12-22T22:20:38+08:00"
+   "updated": "2026-12-23T07:18:10+08:00"
   },
   {
    "id": "libs",
@@ -39,7 +39,7 @@
    "ok": true,
    "error": "",
    "count": 12,
-   "updated": "2026-12-22T22:20:38+08:00"
+   "updated": "2026-12-23T07:18:10+08:00"
   },
   {
    "id": "swift-evolution",
@@ -48,11 +48,155 @@
    "color": "#f05138",
    "ok": true,
    "error": "",
-   "count": 87,
-   "updated": "2026-12-22T22:20:38+08:00"
+   "count": 88,
+   "updated": "2026-12-23T07:18:10+08:00"
   }
  ],
  "items": [
+  {
+   "id": "https://developer.apple.com/news/releases/release-20261222f/",
+   "source": "apple-releases",
+   "kind": "release",
+   "title": "iOS 27.4 beta 1 v2 (24D5036l)",
+   "url": "https://developer.apple.com/news/releases/release-20261222f/",
+   "date": "2026-12-23T02:00:00+08:00",
+   "summary": "",
+   "platform": "iOS",
+   "version": "27.4",
+   "stage": "Beta 1 v2",
+   "build": "24D5036l",
+   "links": [
+    {
+     "text": "View downloads",
+     "url": "https://developer.apple.com/download/os/"
+    },
+    {
+     "text": "View release notes",
+     "url": "https://developer.apple.com/go/?id=ios-27_4-rn"
+    }
+   ],
+   "first_seen": "2026-12-23T07:18:10+08:00"
+  },
+  {
+   "id": "https://developer.apple.com/news/releases/release-20261222e/",
+   "source": "apple-releases",
+   "kind": "release",
+   "title": "iPadOS 27.4 beta 1 v2 (24D5036l)",
+   "url": "https://developer.apple.com/news/releases/release-20261222e/",
+   "date": "2026-12-23T02:00:00+08:00",
+   "summary": "",
+   "platform": "iPadOS",
+   "version": "27.4",
+   "stage": "Beta 1 v2",
+   "build": "24D5036l",
+   "links": [
+    {
+     "text": "View downloads",
+     "url": "https://developer.apple.com/download/os/"
+    },
+    {
+     "text": "View release notes",
+     "url": "https://developer.apple.com/go/?id=ipados-27_4-rn"
+    }
+   ],
+   "first_seen": "2026-12-23T07:18:10+08:00"
+  },
+  {
+   "id": "https://developer.apple.com/news/releases/release-20261222d/",
+   "source": "apple-releases",
+   "kind": "release",
+   "title": "macOS 27.4 beta 1 v2 (26D5036l)",
+   "url": "https://developer.apple.com/news/releases/release-20261222d/",
+   "date": "2026-12-23T02:00:00+08:00",
+   "summary": "",
+   "platform": "macOS",
+   "version": "27.4",
+   "stage": "Beta 1 v2",
+   "build": "26D5036l",
+   "links": [
+    {
+     "text": "View downloads",
+     "url": "https://developer.apple.com/download/os/"
+    },
+    {
+     "text": "View release notes",
+     "url": "https://developer.apple.com/go/?id=macos-27_4-rn"
+    }
+   ],
+   "first_seen": "2026-12-23T07:18:10+08:00"
+  },
+  {
+   "id": "https://developer.apple.com/news/releases/release-20261222c/",
+   "source": "apple-releases",
+   "kind": "release",
+   "title": "tvOS 27.4 beta 1 v2 (24K5531l)",
+   "url": "https://developer.apple.com/news/releases/release-20261222c/",
+   "date": "2026-12-23T02:00:00+08:00",
+   "summary": "",
+   "platform": "tvOS",
+   "version": "27.4",
+   "stage": "Beta 1 v2",
+   "build": "24K5531l",
+   "links": [
+    {
+     "text": "View downloads",
+     "url": "https://developer.apple.com/download/os/"
+    },
+    {
+     "text": "View release notes",
+     "url": "https://developer.apple.com/go/?id=tvos-27_4-rn"
+    }
+   ],
+   "first_seen": "2026-12-23T07:18:10+08:00"
+  },
+  {
+   "id": "https://developer.apple.com/news/releases/release-20261222b/",
+   "source": "apple-releases",
+   "kind": "release",
+   "title": "visionOS 27.4 beta 1 v2 (24N5531k)",
+   "url": "https://developer.apple.com/news/releases/release-20261222b/",
+   "date": "2026-12-23T02:00:00+08:00",
+   "summary": "",
+   "platform": "visionOS",
+   "version": "27.4",
+   "stage": "Beta 1 v2",
+   "build": "24N5531k",
+   "links": [
+    {
+     "text": "View downloads",
+     "url": "https://developer.apple.com/download/os/"
+    },
+    {
+     "text": "View release notes",
+     "url": "https://developer.apple.com/go/?id=visionos-27_4-rn"
+    }
+   ],
+   "first_seen": "2026-12-23T07:18:10+08:00"
+  },
+  {
+   "id": "https://developer.apple.com/news/releases/release-20261222a/",
+   "source": "apple-releases",
+   "kind": "release",
+   "title": "watchOS 27.4 beta 1 v2 (24S5531l)",
+   "url": "https://developer.apple.com/news/releases/release-20261222a/",
+   "date": "2026-12-23T02:00:00+08:00",
+   "summary": "",
+   "platform": "watchOS",
+   "version": "27.4",
+   "stage": "Beta 1 v2",
+   "build": "24S5531l",
+   "links": [
+    {
+     "text": "View downloads",
+     "url": "https://developer.apple.com/download/os/"
+    },
+    {
+     "text": "View release notes",
+     "url": "https://developer.apple.com/go/?id=watchos-27_4-rn"
+    }
+   ],
+   "first_seen": "2026-12-23T07:18:10+08:00"
+  },
   {
    "id": "https://developer.apple.com/news/releases/release-20261221k/",
    "source": "apple-releases",
@@ -10121,105 +10265,6 @@
     }
    ],
    "first_seen": "2026-12-01T10:34:10+08:00"
-  },
-  {
-   "id": "https://developer.apple.com/news/releases/release-20260511c/",
-   "source": "apple-releases",
-   "kind": "release",
-   "title": "macOS 26.5 (25F71)",
-   "url": "https://developer.apple.com/news/releases/release-20260511c/",
-   "date": "2026-05-12T01:00:00+08:00",
-   "summary": "",
-   "platform": "macOS",
-   "version": "26.5",
-   "stage": "正式版",
-   "build": "25F71",
-   "links": [
-    {
-     "text": "View downloads",
-     "url": "https://developer.apple.com/download/os"
-    }
-   ],
-   "first_seen": "2026-12-01T10:34:10+08:00"
-  },
-  {
-   "id": "https://developer.apple.com/news/releases/release-20260511b/",
-   "source": "apple-releases",
-   "kind": "release",
-   "title": "iPadOS 26.5 (23F77)",
-   "url": "https://developer.apple.com/news/releases/release-20260511b/",
-   "date": "2026-05-12T01:00:00+08:00",
-   "summary": "",
-   "platform": "iPadOS",
-   "version": "26.5",
-   "stage": "正式版",
-   "build": "23F77",
-   "links": [
-    {
-     "text": "View downloads",
-     "url": "https://developer.apple.com/download/os"
-    },
-    {
-     "text": "View release notes",
-     "url": "https://developer.apple.com/go/?id=ipados-26_5-rn"
-    }
-   ],
-   "first_seen": "2026-12-01T10:34:10+08:00"
-  },
-  {
-   "id": "https://developer.apple.com/news/releases/release-20260511a/",
-   "source": "apple-releases",
-   "kind": "release",
-   "title": "iOS 26.5 (23F77)",
-   "url": "https://developer.apple.com/news/releases/release-20260511a/",
-   "date": "2026-05-12T01:00:00+08:00",
-   "summary": "",
-   "platform": "iOS",
-   "version": "26.5",
-   "stage": "正式版",
-   "build": "23F77",
-   "links": [
-    {
-     "text": "View downloads",
-     "url": "https://developer.apple.com/download/os"
-    }
-   ],
-   "first_seen": "2026-12-01T10:34:10+08:00"
-  },
-  {
-   "id": "https://developer.apple.com/news/?id=x4eyetnp",
-   "source": "apple-news",
-   "kind": "news",
-   "title": "Brazilian betting license requirement for App Store availability",
-   "url": "https://developer.apple.com/news/?id=x4eyetnp",
-   "date": "2026-05-09T00:30:46+08:00",
-   "summary": "Following changes to Brazil’s fixed-odds betting regulation, apps with fixed-odds betting (gambling) features can now be distributed on the App Store in Brazil with a valid fixed-odds betting license …",
-   "body": "Following changes to Brazil’s fixed-odds betting regulation, apps with fixed-odds betting (gambling) features can now be distributed on the App Store in Brazil with a valid fixed-odds betting license from the Secretariat of Prizes and Bets (SPA). If any of your apps include these features (indicated by selecting “Yes” to the gambling question in the age rating questionnaire in App Store Connect), you’ll need to provide this license. Keep in mind that answering “Yes” to the gambling question in the age rating questionnaire will set your Brazil age rating to A18.",
-   "first_seen": "2026-10-20T17:47:16+08:00"
-  },
-  {
-   "id": "https://developer.apple.com/news/?id=9lhp8vcj",
-   "source": "apple-news",
-   "kind": "news",
-   "title": "To those who build community",
-   "url": "https://developer.apple.com/news/?id=9lhp8vcj",
-   "date": "2026-05-05T08:31:09+08:00",
-   "summary": "Meet some of the inspiring people who are making a difference in the Apple developer community through technical contributions, thoughtful mentorship, and a commitment to helping others succeed.",
-   "first_seen": "2026-10-20T17:47:16+08:00"
-  },
-  {
-   "id": "https://github.com/Alamofire/Alamofire/releases/tag/5.12.0",
-   "source": "libs",
-   "kind": "lib",
-   "title": "Alamofire 5.12.0",
-   "url": "https://github.com/Alamofire/Alamofire/releases/tag/5.12.0",
-   "date": "2026-05-05T01:44:54Z",
-   "summary": "Released on 2026-05-04. All issues associated with this milestone can be found using this filter . Added FreeBSD compilation support. Added by Al Hoang in Pull Request #4029 . Updated Various CI confi…",
-   "lib": "Alamofire",
-   "repo": "Alamofire/Alamofire",
-   "version": "5.12.0",
-   "body": "Released on 2026-05-04. All issues associated with this milestone can be found using this filter . Added FreeBSD compilation support. Added by Al Hoang in Pull Request #4029 . Updated Various CI configurations. Updated by Jon Shier in Pull Request #4030 . Fixed Rare race in Request.suspend() and Request.cancel() where the state update would be lost if it occurred before the task was created. Fixed by Jon Shier in Pull Request #4030 . Request.cancel() incorrect called Request.finish() when the underlying task was already .completed . Fixed by Jon Shier in Pull Request #4030 . Rare race in Request.resume() that could lead to multiple URLSessionTask s created. Fixed by Jon Shier in Pull Request #4030 . Repeated calls to Request.suspend() and Request.resume() could lead to multiple pipeline executions. Fixed by Jon Shier in Pull Request #4030 . Thread-safety issue in Session.deinit when accessing internal state. Fixed by Jon Shier in Pull Request #4030 . Rare Request.finish() race in Session.deinit . Fixed by Jon Shier in Pull Request #4030 . Session.deinit called Request.finish() on Request s that were already finished. Fixed by Jon Shier in Pull Request #4030 . Request.onHTTPRequest didn't call the full Request.cancel() when the .cancel disposition was returned. Fixed by Jon Shier in Pull Request #4030 . Multiple unlikely force unwrap or unowned self crashes. Fixed by Jon Shier in Pull Request #4030 . Write to DataStreamRequest 's outputStream after it was closed. Fixed by Jon …",
-   "first_seen": "2026-10-20T17:47:16+08:00"
   }
  ],
  "libs": [
@@ -10681,6 +10726,37 @@
   }
  ],
  "evolution": [
+  {
+   "id": "SE-0575",
+   "title": "`nowait` and `@oneway` method calls",
+   "state": "activeReview",
+   "version": "",
+   "start": "2026-12-22T00:00:00Z",
+   "end": "2027-01-05T00:00:00Z",
+   "url": "https://github.com/swiftlang/swift-evolution/blob/main/proposals/0575-oneway-methods.md",
+   "summary": "This proposal introduces oneway method calls, spelled with the `nowait` keyword, that make it easier to interact with isolated code from synchronous contexts. It also introduces the `@oneway` attribute for distributed me…",
+   "authors": [
+    "Konrad 'ktoso' Malawski",
+    "Payas Rajan"
+   ],
+   "review_manager": [
+    "Holly Borla"
+   ],
+   "discussions": [
+    {
+     "name": "pitch 1",
+     "url": "https://forums.swift.org/t/pitch-distributed-remotecall-semantics/89357"
+    },
+    {
+     "name": "pitch 2",
+     "url": "https://forums.swift.org/t/pitch-2-send-and-oneway-method-calls/90305"
+    },
+    {
+     "name": "review",
+     "url": "https://forums.swift.org/t/se-0575-nowait-and-oneway-method-calls/91919"
+    }
+   ]
+  },
   {
    "id": "SE-0574",
    "title": "Synchronous `withTaskCancellationHandler` and `withTaskPriorityEscalationHandler`",
