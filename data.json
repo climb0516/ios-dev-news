@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:46:20+08:00",
+ "updated": "2026-12-22T08:48:06+08:00",
  "sources": [
   {
    "id": "apple-releases",
@@ -8,8 +8,8 @@
    "color": "#0a84ff",
    "ok": true,
    "error": "",
-   "count": 298,
-   "updated": "2026-12-21T23:46:20+08:00"
+   "count": 309,
+   "updated": "2026-12-22T08:48:06+08:00"
   },
   {
    "id": "apple-news",
@@ -19,7 +19,7 @@
    "ok": true,
    "error": "",
    "count": 60,
-   "updated": "2026-12-21T23:46:20+08:00"
+   "updated": "2026-12-22T08:48:06+08:00"
   },
   {
    "id": "swift-blog",
@@ -29,7 +29,7 @@
    "ok": true,
    "error": "",
    "count": 20,
-   "updated": "2026-12-21T23:46:20+08:00"
+   "updated": "2026-12-22T08:48:06+08:00"
   },
   {
    "id": "libs",
@@ -39,7 +39,7 @@
    "ok": true,
    "error": "",
    "count": 12,
-   "updated": "2026-12-21T23:46:20+08:00"
+   "updated": "2026-12-22T08:48:06+08:00"
   },
   {
    "id": "swift-evolution",
@@ -49,10 +49,230 @@
    "ok": true,
    "error": "",
    "count": 87,
-   "updated": "2026-12-21T23:46:20+08:00"
+   "updated": "2026-12-22T08:48:06+08:00"
   }
  ],
  "items": [
+  {
+   "id": "https://developer.apple.com/news/releases/release-20261221k/",
+   "source": "apple-releases",
+   "kind": "release",
+   "title": "iOS 27.3.1 (24C101)",
+   "url": "https://developer.apple.com/news/releases/release-20261221k/",
+   "date": "2026-12-22T02:00:00+08:00",
+   "summary": "",
+   "platform": "iOS",
+   "version": "27.3.1",
+   "stage": "正式版",
+   "build": "24C101",
+   "links": [
+    {
+     "text": "View downloads",
+     "url": "https://developer.apple.com/download/os"
+    }
+   ],
+   "first_seen": "2026-12-22T08:48:06+08:00"
+  },
+  {
+   "id": "https://developer.apple.com/news/releases/release-20261221j/",
+   "source": "apple-releases",
+   "kind": "release",
+   "title": "iPadOS 27.3.1 (24C101)",
+   "url": "https://developer.apple.com/news/releases/release-20261221j/",
+   "date": "2026-12-22T02:00:00+08:00",
+   "summary": "",
+   "platform": "iPadOS",
+   "version": "27.3.1",
+   "stage": "正式版",
+   "build": "24C101",
+   "links": [
+    {
+     "text": "View downloads",
+     "url": "https://developer.apple.com/download/os"
+    }
+   ],
+   "first_seen": "2026-12-22T08:48:06+08:00"
+  },
+  {
+   "id": "https://developer.apple.com/news/releases/release-20261221i/",
+   "source": "apple-releases",
+   "kind": "release",
+   "title": "macOS 27.3.1 (26C91)",
+   "url": "https://developer.apple.com/news/releases/release-20261221i/",
+   "date": "2026-12-22T02:00:00+08:00",
+   "summary": "",
+   "platform": "macOS",
+   "version": "27.3.1",
+   "stage": "正式版",
+   "build": "26C91",
+   "links": [
+    {
+     "text": "View downloads",
+     "url": "https://developer.apple.com/download/os"
+    }
+   ],
+   "first_seen": "2026-12-22T08:48:06+08:00"
+  },
+  {
+   "id": "https://developer.apple.com/news/releases/release-20261221h/",
+   "source": "apple-releases",
+   "kind": "release",
+   "title": "tvOS 27.3.1 (24K330)",
+   "url": "https://developer.apple.com/news/releases/release-20261221h/",
+   "date": "2026-12-22T02:00:00+08:00",
+   "summary": "",
+   "platform": "tvOS",
+   "version": "27.3.1",
+   "stage": "正式版",
+   "build": "24K330",
+   "links": [
+    {
+     "text": "View downloads",
+     "url": "https://developer.apple.com/download/os"
+    }
+   ],
+   "first_seen": "2026-12-22T08:48:06+08:00"
+  },
+  {
+   "id": "https://developer.apple.com/news/releases/release-20261221g/",
+   "source": "apple-releases",
+   "kind": "release",
+   "title": "visionOS 27.3.1 (24N340)",
+   "url": "https://developer.apple.com/news/releases/release-20261221g/",
+   "date": "2026-12-22T02:00:00+08:00",
+   "summary": "",
+   "platform": "visionOS",
+   "version": "27.3.1",
+   "stage": "正式版",
+   "build": "24N340",
+   "links": [
+    {
+     "text": "View downloads",
+     "url": "https://developer.apple.com/download/os"
+    }
+   ],
+   "first_seen": "2026-12-22T08:48:06+08:00"
+  },
+  {
+   "id": "https://developer.apple.com/news/releases/release-20261221f/",
+   "source": "apple-releases",
+   "kind": "release",
+   "title": "watchOS 27.3.1 (24S320)",
+   "url": "https://developer.apple.com/news/releases/release-20261221f/",
+   "date": "2026-12-22T02:00:00+08:00",
+   "summary": "",
+   "platform": "watchOS",
+   "version": "27.3.1",
+   "stage": "正式版",
+   "build": "24S320",
+   "links": [
+    {
+     "text": "View downloads",
+     "url": "https://developer.apple.com/download/os"
+    }
+   ],
+   "first_seen": "2026-12-22T08:48:06+08:00"
+  },
+  {
+   "id": "https://developer.apple.com/news/releases/release-20261221e/",
+   "source": "apple-releases",
+   "kind": "release",
+   "title": "HomeView Software 27.3.1 (24V690)",
+   "url": "https://developer.apple.com/news/releases/release-20261221e/",
+   "date": "2026-12-22T02:00:00+08:00",
+   "summary": "",
+   "platform": "其他",
+   "version": "",
+   "stage": "",
+   "build": "",
+   "links": [
+    {
+     "text": "View downloads",
+     "url": "https://developer.apple.com/download/os"
+    }
+   ],
+   "first_seen": "2026-12-22T08:48:06+08:00"
+  },
+  {
+   "id": "https://developer.apple.com/news/releases/release-20261221d/",
+   "source": "apple-releases",
+   "kind": "release",
+   "title": "iPadOS 26.7.5 (23H250)",
+   "url": "https://developer.apple.com/news/releases/release-20261221d/",
+   "date": "2026-12-22T02:00:00+08:00",
+   "summary": "",
+   "platform": "iPadOS",
+   "version": "26.7.5",
+   "stage": "正式版",
+   "build": "23H250",
+   "links": [
+    {
+     "text": "View downloads",
+     "url": "https://developer.apple.com/download/os"
+    }
+   ],
+   "first_seen": "2026-12-22T08:48:06+08:00"
+  },
+  {
+   "id": "https://developer.apple.com/news/releases/release-20261221c/",
+   "source": "apple-releases",
+   "kind": "release",
+   "title": "iOS 18.7.13 (22H401)",
+   "url": "https://developer.apple.com/news/releases/release-20261221c/",
+   "date": "2026-12-22T02:00:00+08:00",
+   "summary": "",
+   "platform": "iOS",
+   "version": "18.7.13",
+   "stage": "正式版",
+   "build": "22H401",
+   "links": [
+    {
+     "text": "View downloads",
+     "url": "https://developer.apple.com/download/os"
+    }
+   ],
+   "first_seen": "2026-12-22T08:48:06+08:00"
+  },
+  {
+   "id": "https://developer.apple.com/news/releases/release-20261221b/",
+   "source": "apple-releases",
+   "kind": "release",
+   "title": "iPadOS 18.7.13 (22H401)",
+   "url": "https://developer.apple.com/news/releases/release-20261221b/",
+   "date": "2026-12-22T02:00:00+08:00",
+   "summary": "",
+   "platform": "iPadOS",
+   "version": "18.7.13",
+   "stage": "正式版",
+   "build": "22H401",
+   "links": [
+    {
+     "text": "View downloads",
+     "url": "https://developer.apple.com/download/os"
+    }
+   ],
+   "first_seen": "2026-12-22T08:48:06+08:00"
+  },
+  {
+   "id": "https://developer.apple.com/news/releases/release-20261221a/",
+   "source": "apple-releases",
+   "kind": "release",
+   "title": "iPadOS 17.7.12 (21H472)",
+   "url": "https://developer.apple.com/news/releases/release-20261221a/",
+   "date": "2026-12-22T02:00:00+08:00",
+   "summary": "",
+   "platform": "iPadOS",
+   "version": "17.7.12",
+   "stage": "正式版",
+   "build": "21H472",
+   "links": [
+    {
+     "text": "View downloads",
+     "url": "https://developer.apple.com/download/os"
+    }
+   ],
+   "first_seen": "2026-12-22T08:48:06+08:00"
+  },
   {
    "id": "https://developer.apple.com/news/?id=35iax50x",
    "source": "apple-news",
@@ -10000,140 +10220,6 @@
    "version": "5.12.0",
    "body": "Released on 2026-05-04. All issues associated with this milestone can be found using this filter . Added FreeBSD compilation support. Added by Al Hoang in Pull Request #4029 . Updated Various CI configurations. Updated by Jon Shier in Pull Request #4030 . Fixed Rare race in Request.suspend() and Request.cancel() where the state update would be lost if it occurred before the task was created. Fixed by Jon Shier in Pull Request #4030 . Request.cancel() incorrect called Request.finish() when the underlying task was already .completed . Fixed by Jon Shier in Pull Request #4030 . Rare race in Request.resume() that could lead to multiple URLSessionTask s created. Fixed by Jon Shier in Pull Request #4030 . Repeated calls to Request.suspend() and Request.resume() could lead to multiple pipeline executions. Fixed by Jon Shier in Pull Request #4030 . Thread-safety issue in Session.deinit when accessing internal state. Fixed by Jon Shier in Pull Request #4030 . Rare Request.finish() race in Session.deinit . Fixed by Jon Shier in Pull Request #4030 . Session.deinit called Request.finish() on Request s that were already finished. Fixed by Jon Shier in Pull Request #4030 . Request.onHTTPRequest didn't call the full Request.cancel() when the .cancel disposition was returned. Fixed by Jon Shier in Pull Request #4030 . Multiple unlikely force unwrap or unowned self crashes. Fixed by Jon Shier in Pull Request #4030 . Write to DataStreamRequest 's outputStream after it was closed. Fixed by Jon …",
    "first_seen": "2026-10-20T17:47:16+08:00"
-  },
-  {
-   "id": "https://swift.org/blog/whats-new-in-swift-april-2026/",
-   "source": "swift-blog",
-   "kind": "blog",
-   "title": "What's new in Swift: April 2026 Edition",
-   "url": "https://swift.org/blog/whats-new-in-swift-april-2026/",
-   "date": "2026-05-01T06:30:00-04:00",
-   "summary": "Welcome to “What’s new in Swift,” a curated digest of releases, videos, and discussions in the Swift project and community. The 1.0 release of valkey-swift was recently announced on the Valkey blog . …",
-   "first_seen": "2026-10-20T17:47:16+08:00"
-  },
-  {
-   "id": "https://www.swift.org/blog/whats-new-in-swift-april-2026/",
-   "source": "swift-blog",
-   "kind": "blog",
-   "title": "What's new in Swift: April 2026 Edition",
-   "url": "https://www.swift.org/blog/whats-new-in-swift-april-2026/",
-   "date": "2026-05-01T06:30:00-04:00",
-   "summary": "Welcome to “What’s new in Swift,” a curated digest of releases, videos, and discussions in the Swift project and community. The 1.0 release of valkey-swift was recently announced on the Valkey blog . …",
-   "body": "Welcome to “What’s new in Swift,” a curated digest of releases, videos, and discussions in the Swift project and community. The 1.0 release of valkey-swift was recently announced on the Valkey blog . We’ve invited one of the authors to be this month’s guest contributor: Hi, I’m Adam Fowler, an open source developer working in the Swift on server ecosystem. I am excited to announce the 1.0 release of valkey-swift - a production-grade Swift client for Valkey . Valkey is a high-performance datastore commonly used as a caching layer or message broker in server applications. It is an open source fo…",
-   "first_seen": "2026-10-21T05:43:15+08:00"
-  },
-  {
-   "id": "https://developer.apple.com/news/?id=agq42lxe",
-   "source": "apple-news",
-   "kind": "news",
-   "title": "Now Available: Monthly Subscriptions with a 12-Month Commitment",
-   "url": "https://developer.apple.com/news/?id=agq42lxe",
-   "date": "2026-04-27T21:00:33+08:00",
-   "summary": "Today, we’re introducing a new way that people can pay for your auto-renewable subscriptions on the App Store: monthly subscriptions with a 12-month commitment. This new payment option allows you to o…",
-   "body": "Today, we’re introducing a new way that people can pay for your auto-renewable subscriptions on the App Store: monthly subscriptions with a 12-month commitment. This new payment option allows you to offer subscribers more affordable options. People can cancel their subscription at any time, which will prevent the subscription from renewing after they’ve completed their agreed-to payments to fulfill their commitment.",
-   "first_seen": "2026-10-20T17:47:16+08:00"
-  },
-  {
-   "id": "https://developer.apple.com/news/?id=5t9gew40",
-   "source": "apple-news",
-   "kind": "news",
-   "title": "Lykke Studios: In pursuit of puffy perfection",
-   "url": "https://developer.apple.com/news/?id=5t9gew40",
-   "date": "2026-04-24T21:00:15+08:00",
-   "summary": "The delightful game puffies. combines the satisfying snap of a jigsaw puzzle with the nostalgic delight of a sticker book.",
-   "first_seen": "2026-10-20T17:47:16+08:00"
-  },
-  {
-   "id": "https://swift.org/blog/expanding-swift-ide-support/",
-   "source": "swift-blog",
-   "kind": "blog",
-   "title": "Expanding Swift's IDE Support",
-   "url": "https://swift.org/blog/expanding-swift-ide-support/",
-   "date": "2026-04-08T06:00:00-04:00",
-   "summary": "You can now write Swift in a broader range of popular IDEs, including Cursor, VSCodium, AWS’s Kiro, and Google’s Antigravity. By leveraging VS Code extension compatibility, these editors tap directly …",
-   "first_seen": "2026-10-20T17:47:16+08:00"
-  },
-  {
-   "id": "https://www.swift.org/blog/expanding-swift-ide-support/",
-   "source": "swift-blog",
-   "kind": "blog",
-   "title": "Expanding Swift's IDE Support",
-   "url": "https://www.swift.org/blog/expanding-swift-ide-support/",
-   "date": "2026-04-08T06:00:00-04:00",
-   "summary": "You can now write Swift in a broader range of popular IDEs, including Cursor, VSCodium, AWS’s Kiro, and Google’s Antigravity. By leveraging VS Code extension compatibility, these editors tap directly …",
-   "body": "You can now write Swift in a broader range of popular IDEs, including Cursor, VSCodium, AWS’s Kiro, and Google’s Antigravity. By leveraging VS Code extension compatibility, these editors tap directly into the Open VSX Registry, where the official Swift extension is now live . Swift has long supported development using multiple IDEs including VS Code, Xcode, Neovim, and Emacs. Swift is also compatible with editors that implement the Language Server Protocol (LSP). This growing ecosystem of editor support is particularly significant as Swift continues to show its versatility across platforms and…",
-   "first_seen": "2026-10-21T05:43:15+08:00"
-  },
-  {
-   "id": "https://developer.apple.com/news/?id=e1ssia6m",
-   "source": "apple-news",
-   "kind": "news",
-   "title": "Hello Developer: April 2026",
-   "url": "https://developer.apple.com/news/?id=e1ssia6m",
-   "date": "2026-04-07T21:00:16+08:00",
-   "summary": "In this edition: Join us on bilibili and LinkedIn. Catch up on essential sessions before WWDC26. Build a travel app with sample code. Browse the latest edition of our new design gallery. Learn about t…",
-   "body": "In this edition: Join us on bilibili and LinkedIn. Catch up on essential sessions before WWDC26. Build a travel app with sample code. Browse the latest edition of our new design gallery. Learn about the biggest-ever update to Analytics in App Store Connect. Read now",
-   "first_seen": "2026-10-20T17:47:16+08:00"
-  },
-  {
-   "id": "https://github.com/Alamofire/Alamofire/releases/tag/5.11.2",
-   "source": "libs",
-   "kind": "lib",
-   "title": "Alamofire 5.11.2",
-   "url": "https://github.com/Alamofire/Alamofire/releases/tag/5.11.2",
-   "date": "2026-04-06T03:14:26Z",
-   "summary": "Updated Use of #file to #fileID to prevent build system info leakage. Updated by Jon Shier in Pull Request #4003 . CI and dependencies. Updated by Jon Shier in Pull Request #4017 . Fixed A rare race b…",
-   "lib": "Alamofire",
-   "repo": "Alamofire/Alamofire",
-   "version": "5.11.2",
-   "body": "Updated Use of #file to #fileID to prevent build system info leakage. Updated by Jon Shier in Pull Request #4003 . CI and dependencies. Updated by Jon Shier in Pull Request #4017 . Fixed A rare race between the creation of StreamOf values and the start of their iteration, which could miss values. Fixed by Jon Shier in Pull Request #4017 . Handling of duplicate URLSessionTaskMetrics callbacks, likely caused by using the new loading system ( usesClassicLoadingMode = false ). Fixed by Jon Shier in Pull Request #4017 .",
-   "first_seen": "2026-10-20T17:47:16+08:00"
-  },
-  {
-   "id": "https://developer.apple.com/news/?id=9mgkwjnm",
-   "source": "apple-news",
-   "kind": "news",
-   "title": "How Infold Games fashioned an open world for Infinity Nikki",
-   "url": "https://developer.apple.com/news/?id=9mgkwjnm",
-   "date": "2026-04-04T00:02:01+08:00",
-   "summary": "Infinity Nikki is a literally glowing example of what video game graphics can be. The fifth in a series of dress-up titles from Infold Games, Infinity Nikki is also the first to embrace elements of RP…",
-   "body": "Infinity Nikki is a literally glowing example of what video game graphics can be. The fifth in a series of dress-up titles from Infold Games, Infinity Nikki is also the first to embrace elements of RPG action-adventure. But instead of tracking down weapons and battling bad guys, this installment finds its wide-eyed heroine solving puzzles by collecting enchanted outfits found throughout a series of wondrous lands. Infinity Nikki Available on: iPhone, iPad Based in: Shanghai Awards: Apple Design Award winner for Visuals and Graphics (2025), App Store Awards Game of the Year finalist (2025), App Store Editors’ Choice Download Infinity Nikki from the App Store > The fashion-forward gameplay still remains, of course. Nikki’s dress sways and waves every step of the way, while capes sparkle and …",
-   "first_seen": "2026-10-20T17:47:16+08:00"
-  },
-  {
-   "id": "https://developer.apple.com/news/?id=cmd9p4g7",
-   "source": "apple-news",
-   "kind": "news",
-   "title": "Q&A: How Plane Finder set itself up for the long haul",
-   "url": "https://developer.apple.com/news/?id=cmd9p4g7",
-   "date": "2026-04-04T00:00:01+08:00",
-   "summary": "Plane Finder is a sparkling example of what happens when a small team grows with a platform. Launched in 2009, Plane Finder didn’t scale over the years by adding headcount, vendors, or complexity. Ins…",
-   "body": "Plane Finder is a sparkling example of what happens when a small team grows with a platform. Launched in 2009, Plane Finder didn’t scale over the years by adding headcount, vendors, or complexity. Instead, founders Jodie and Lee Armstrong made a long-term bet on Apple’s ecosystem — staying native, sticking close to first-party tools, and reading platform signals early. And over time, an app that began as “planes on a map” evolved into a full end-to-end flight-tracking business — one that includes a global network of physical hardware — built and operated by a team of just eight people. We talked to the married founders about their early days, the new design and Liquid Glass, and the challenges of running a global flight tracking network. Plane Finder Available on: iPhone, iPad, Apple Watch…",
-   "first_seen": "2026-10-20T17:47:16+08:00"
-  },
-  {
-   "id": "https://developer.apple.com/news/releases/release-20260401c/",
-   "source": "apple-releases",
-   "kind": "release",
-   "title": "App Store Connect 3.2",
-   "url": "https://developer.apple.com/news/releases/release-20260401c/",
-   "date": "2026-04-02T04:00:00+08:00",
-   "summary": "",
-   "platform": "其他",
-   "version": "",
-   "stage": "",
-   "build": "",
-   "links": [
-    {
-     "text": "Download the app",
-     "url": "https://apps.apple.com/us/app/app-store-connect/id1234793120"
-    },
-    {
-     "text": "View release notes",
-     "url": "https://developer.apple.com/help/app-store-connect/release-notes/"
-    }
-   ],
-   "first_seen": "2026-12-01T10:34:10+08:00"
   }
  ],
  "libs": [
