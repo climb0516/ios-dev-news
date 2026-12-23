@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T07:18:10+08:00",
+ "updated": "2026-12-23T14:14:57+08:00",
  "sources": [
   {
    "id": "apple-releases",
@@ -9,7 +9,7 @@
    "ok": true,
    "error": "",
    "count": 315,
-   "updated": "2026-12-23T07:18:10+08:00"
+   "updated": "2026-12-23T14:14:57+08:00"
   },
   {
    "id": "apple-news",
@@ -19,7 +19,7 @@
    "ok": true,
    "error": "",
    "count": 60,
-   "updated": "2026-12-23T07:18:10+08:00"
+   "updated": "2026-12-23T14:14:57+08:00"
   },
   {
    "id": "swift-blog",
@@ -29,7 +29,7 @@
    "ok": true,
    "error": "",
    "count": 20,
-   "updated": "2026-12-23T07:18:10+08:00"
+   "updated": "2026-12-23T14:14:57+08:00"
   },
   {
    "id": "libs",
@@ -39,7 +39,7 @@
    "ok": true,
    "error": "",
    "count": 12,
-   "updated": "2026-12-23T07:18:10+08:00"
+   "updated": "2026-12-23T14:14:57+08:00"
   },
   {
    "id": "swift-evolution",
@@ -49,10 +49,20 @@
    "ok": true,
    "error": "",
    "count": 88,
-   "updated": "2026-12-23T07:18:10+08:00"
+   "updated": "2026-12-23T14:14:57+08:00"
   }
  ],
  "items": [
+  {
+   "id": "https://developer.apple.com/news/high-frequency-inside-the-ever-evolving-world-of-wuthering-waves",
+   "source": "apple-news",
+   "kind": "news",
+   "title": "High frequency: Inside the ever-evolving world of *Wuthering Waves*",
+   "url": "https://developer.apple.com/news/high-frequency-inside-the-ever-evolving-world-of-wuthering-waves",
+   "date": "2026-12-23T08:45:00+08:00",
+   "summary": "With combat that’s a symphony of perfectly timed dodges, parries, and lightning-quick character swaps, *Wuthering Waves* is a game fine-tuned for speed.",
+   "first_seen": "2026-12-23T14:14:57+08:00"
+  },
   {
    "id": "https://developer.apple.com/news/releases/release-20261222f/",
    "source": "apple-releases",
@@ -10238,30 +10248,6 @@
     {
      "text": "View release notes",
      "url": "https://developer.apple.com/go/?id=visionos-26_5-rn"
-    }
-   ],
-   "first_seen": "2026-12-01T10:34:10+08:00"
-  },
-  {
-   "id": "https://developer.apple.com/news/releases/release-20260511d/",
-   "source": "apple-releases",
-   "kind": "release",
-   "title": "tvOS 26.5 (23L471)",
-   "url": "https://developer.apple.com/news/releases/release-20260511d/",
-   "date": "2026-05-12T01:00:00+08:00",
-   "summary": "",
-   "platform": "tvOS",
-   "version": "26.5",
-   "stage": "正式版",
-   "build": "23L471",
-   "links": [
-    {
-     "text": "View downloads",
-     "url": "https://developer.apple.com/download/os"
-    },
-    {
-     "text": "View release notes",
-     "url": "https://developer.apple.com/go/?id=tvos-26_5-rn"
     }
    ],
    "first_seen": "2026-12-01T10:34:10+08:00"
