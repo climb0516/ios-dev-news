@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T22:00:51+08:00",
+ "updated": "2026-12-24T07:13:31+08:00",
  "sources": [
   {
    "id": "apple-releases",
@@ -9,7 +9,7 @@
    "ok": true,
    "error": "",
    "count": 315,
-   "updated": "2026-12-23T22:00:51+08:00"
+   "updated": "2026-12-24T07:13:31+08:00"
   },
   {
    "id": "apple-news",
@@ -19,7 +19,7 @@
    "ok": true,
    "error": "",
    "count": 60,
-   "updated": "2026-12-23T22:00:51+08:00"
+   "updated": "2026-12-24T07:13:31+08:00"
   },
   {
    "id": "swift-blog",
@@ -29,7 +29,7 @@
    "ok": true,
    "error": "",
    "count": 20,
-   "updated": "2026-12-23T22:00:51+08:00"
+   "updated": "2026-12-24T07:13:31+08:00"
   },
   {
    "id": "libs",
@@ -39,7 +39,7 @@
    "ok": true,
    "error": "",
    "count": 12,
-   "updated": "2026-12-23T22:00:51+08:00"
+   "updated": "2026-12-24T07:13:31+08:00"
   },
   {
    "id": "swift-evolution",
@@ -49,10 +49,21 @@
    "ok": true,
    "error": "",
    "count": 88,
-   "updated": "2026-12-23T22:00:51+08:00"
+   "updated": "2026-12-24T07:13:31+08:00"
   }
  ],
  "items": [
+  {
+   "id": "https://developer.apple.com/news/age-assurance-frameworks-and-updates",
+   "source": "apple-news",
+   "kind": "news",
+   "title": "Age assurance frameworks and updates",
+   "url": "https://developer.apple.com/news/age-assurance-frameworks-and-updates",
+   "date": "2026-12-24T01:00:45+08:00",
+   "summary": "Age assurance laws and related requirements continue to evolve across regions. Follow the latest developments and find new resources we’re adding to help you plan for the obligations that apply to you…",
+   "body": "Age assurance laws and related requirements continue to evolve across regions. Follow the latest developments and find new resources we’re adding to help you plan for the obligations that apply to your apps and games.",
+   "first_seen": "2026-12-24T07:13:31+08:00"
+  },
   {
    "id": "https://developer.apple.com/news/high-frequency-inside-the-ever-evolving-world-of-wuthering-waves",
    "source": "apple-news",
@@ -10224,30 +10235,6 @@
     {
      "text": "View release notes",
      "url": "https://developer.apple.com/go/?id=watchos-26_5-rn"
-    }
-   ],
-   "first_seen": "2026-12-01T10:34:10+08:00"
-  },
-  {
-   "id": "https://developer.apple.com/news/releases/release-20260511e/",
-   "source": "apple-releases",
-   "kind": "release",
-   "title": "visionOS 26.5 (23O471)",
-   "url": "https://developer.apple.com/news/releases/release-20260511e/",
-   "date": "2026-05-12T01:00:00+08:00",
-   "summary": "",
-   "platform": "visionOS",
-   "version": "26.5",
-   "stage": "正式版",
-   "build": "23O471",
-   "links": [
-    {
-     "text": "View downloads",
-     "url": "https://developer.apple.com/download/os"
-    },
-    {
-     "text": "View release notes",
-     "url": "https://developer.apple.com/go/?id=visionos-26_5-rn"
     }
    ],
    "first_seen": "2026-12-01T10:34:10+08:00"
